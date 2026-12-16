@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冲绳双人悠闲手账 · 2027.03.20–03.27（10点出门 · 精准班车 & 琉球服版）</title>
+  <meta name="description" content="2027年3月20日至27日冲绳8天7夜双人无自驾悠闲旅行规划：10点出门节奏、精准班车与等车站台、Klook一日游、琉球服体验、全新首里城、Chiikawa圣地巡礼与预约清单。" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; scroll-behavior: smooth; }
+    .soft-teal { background-color: color-mix(in srgb, var(--chart-1) 12%, transparent); color: var(--chart-1); }
+    .soft-coral { background-color: color-mix(in srgb, var(--chart-2) 13%, transparent); color: var(--chart-2); }
+    .soft-amber { background-color: color-mix(in srgb, var(--warning) 14%, transparent); color: var(--warning); }
+    .soft-green { background-color: color-mix(in srgb, var(--success) 13%, transparent); color: var(--success); }
+    .soft-pink { background-color: color-mix(in srgb, var(--chart-5) 14%, transparent); color: var(--chart-5); }
+    .soft-primary { background-color: color-mix(in srgb, var(--primary) 13%, transparent); color: var(--primary); }
+    .ocean-hero {
+      background:
+        radial-gradient(900px 280px at 90% -10%, color-mix(in srgb, var(--chart-1) 18%, transparent), transparent 65%),
+        radial-gradient(600px 260px at 10% 110%, color-mix(in srgb, var(--chart-2) 14%, transparent), transparent 65%),
+        var(--card);
+    }
+    .chiikawa-banner {
+      background:
+        radial-gradient(500px 220px at 95% 20%, color-mix(in srgb, var(--chart-5) 18%, transparent), transparent 65%),
+        radial-gradient(450px 200px at 5% 90%, color-mix(in srgb, var(--warning) 14%, transparent), transparent 65%),
+        var(--card);
+    }
+    .tab-btn { transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 150ms ease; }
+    .tab-btn:active { transform: scale(0.98); }
+    .card-hover { transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease; }
+    .card-hover:hover { border-color: color-mix(in srgb, var(--primary) 45%, var(--border)); transform: translateY(-1px); }
+    .timeline-line { background: linear-gradient(to bottom, color-mix(in srgb, var(--primary) 50%, var(--border)), var(--border)); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .map-pin { cursor: pointer; transition: transform 180ms ease; transform-box: fill-box; transform-origin: center; }
+    .map-pin:hover { transform: scale(1.16); }
+    .expand-panel { transition: opacity 180ms ease; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+  <div id="app" class="max-w-6xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+
+    <!-- Header Hero -->
+    <header class="ocean-hero rounded-2xl border border-[var(--border)] p-5 sm:p-6 shadow-sm">
+      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5">
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-full font-medium soft-teal">2027.03.20 – 03.27 · 8天7夜</span>
+            <span class="px-2.5 py-1 rounded-full font-medium soft-green">默认 10:00 悠闲出门</span>
+            <span class="px-2.5 py-1 rounded-full font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">无自驾 · 精准班车 + Klook</span>
+            <span class="px-2.5 py-1 rounded-full font-medium soft-coral">琉球服体验 · 零水族馆</span>
+            <span class="px-2.5 py-1 rounded-full font-medium soft-pink">Chiikawa 巡礼</span>
+          </div>
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--foreground)]">
+              冲绳双人悠闲漫游手账（精准班车 & 琉球服版）
+            </h1>
+            <p class="mt-1.5 text-sm text-[var(--muted-foreground)] max-w-2xl leading-relaxed">
+              绝大部分日子 10:00 睡饱出门 + 预留充足 Buffer；仅在班次稀少的北部/南部日灵活配合 Klook 一日游；逐段标明<strong class="text-[var(--foreground)]">具体站台、精准车次与支付避坑</strong>，加入正宗琉球服漫步全新开放的首里城正殿！
+            </p>
+          </div>
+        </div>
+
+        <!-- Flight Summary Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 shrink-0 lg:w-80">
+          <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] px-3.5 py-2.5 flex items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
+                <span class="font-semibold text-[var(--foreground)]">去程 3/20 周六</span>
+                <span>春秋 9C6245</span>
+              </div>
+              <div class="text-sm font-semibold tabular-nums text-[var(--foreground)]">
+                10:35 上海浦东 → 14:00 那霸
+              </div>
+            </div>
+            <span class="text-xs px-2 py-1 rounded-md soft-teal font-medium shrink-0">Day 1</span>
+          </div>
+          <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] px-3.5 py-2.5 flex items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
+                <span class="font-semibold text-[var(--foreground)]">返程 3/27 周六</span>
+                <span>春秋 9C6246</span>
+              </div>
+              <div class="text-sm font-semibold tabular-nums text-[var(--foreground)]">
+                15:00 那霸 → 16:30 上海浦东
+              </div>
+            </div>
+            <span class="text-xs px-2 py-1 rounded-md soft-coral font-medium shrink-0">Day 8</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Critical 2027 March Notice Strip + Quick Metrics -->
+      <div class="mt-4 pt-4 border-t border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-2.5 text-xs text-[var(--foreground)]">
+          <span class="px-2 py-0.5 rounded font-semibold soft-amber shrink-0">抢票倒计时</span>
+          <span class="text-[var(--muted-foreground)] leading-relaxed">
+            <strong class="text-[var(--foreground)]">首里城新正殿</strong>已于 2026.11.23 开放，3月门票于 <strong class="text-[var(--foreground)]">2027/01/01 北京时间 12:00</strong> 在 Webket 开抢！<strong class="text-[var(--foreground)]">3/20–22 为日本春分三连休</strong>，酒店建议现在就先锁免费取消房。
+          </span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="jumpChecklistBtn" class="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">
+            预约进度 <span id="headerBookingProgress" class="font-semibold text-[var(--primary)] tabular-nums">0/9</span>
+          </button>
+          <button id="jumpWishlistBtn" class="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">
+            心愿收藏 <span id="headerSavedCount" class="font-semibold text-[var(--chart-2)] tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Tab Navigation -->
+    <nav aria-label="主导航" class="sticky top-2 z-30 bg-[var(--background)]/95 backdrop-blur py-1">
+      <div id="mainTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar p-1.5 rounded-xl bg-[var(--card)] border border-[var(--border)] shadow-sm">
+      </div>
+    </nav>
+
+    <!-- Main Content Views -->
+    <main id="mainContent" class="space-y-5 pb-10"></main>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DATA LAYER — 10:00 AM Leisurely Pace + Verified Bus Stops/Timetables + Ryuso
+    // =========================================================================
+
+    const STORAGE_KEY = 'okinawa_2027_planner_v2';
+
+    const TABS = [
+      { id: 'itinerary', label: '每日行程', sub: '8天7夜' },
+      { id: 'hotels', label: '住宿推荐', sub: '先远后近' },
+      { id: 'chiikawa', label: 'Chiikawa & 购物', sub: '最后两天' },
+      { id: 'food', label: '美食地图', sub: '必吃清单' },
+      { id: 'guide', label: '班车时刻 & 3月攻略', sub: '精准站台' },
+      { id: 'checklist', label: '预约清单 & 预算', sub: '行前准备' }
+    ];
+
+    const MAP_PINS = [
+      { id: 'kouri', name: '古宇利岛', day: 2, x: 200, y: 82, area: '北部' },
+      { id: 'bise', name: '备濑福木林道', day: 2, x: 145, y: 112, area: '北部' },
+      { id: 'manzamo', name: '万座毛', day: 2, x: 162, y: 175, area: '恩纳' },
+      { id: 'bluecave', name: '青之洞窟', day: 3, x: 148, y: 215, area: '恩纳' },
+      { id: 'chatan', name: '北谷美国村 (D1-D3 住)', day: 1, x: 145, y: 262, area: '中部' },
+      { id: 'parco', name: 'PARCO CITY (Chiikawa!)', day: 7, x: 136, y: 300, area: '浦添' },
+      { id: 'naha', name: '那霸市区 / 国际通 (D4-D7 住)', day: 4, x: 130, y: 334, area: '那霸' },
+      { id: 'shuri', name: '首里城 + 琉球服', day: 4, x: 178, y: 336, area: '那霸' },
+      { id: 'kerama', name: '庆良间海域 (下午赏鲸)', day: 5, x: 54, y: 325, area: '离岛' },
+      { id: 'senaga', name: '濑长岛 / 机场', day: 8, x: 112, y: 368, area: '南部' },
+      { id: 'chinen', name: '知念岬 / 玉泉洞', day: 6, x: 196, y: 382, area: '南城' }
+    ];
+
+    const BUS_CHEATSHEET = [
+      {
+        day: 'Day 1',
+        route: '那霸机场 → 北谷美国村',
+        busName: 'Tokyo Bus TK05（北谷直达专线） / 备选 120 路 / 利木津 Area A',
+        boarding: '国内航站楼 1F【5 号站台】（TK05 & 120 路）；或【1 号站台】（利木津 Area A）',
+        schedule: 'TK05 下午约 15:40–15:45（下一班约 17:15）；120 路约 15:15、15:50（每 30–40 分一班兜底）；利木津 Area A 约 15:40 档',
+        alight: 'TK05 在「Chatan Gateway」；120 路在「美浜アメリカンビレッジ入口」；利木津直达 LEQU 酒店门口',
+        pay: 'TK05 ¥1,000（现金/Suica/信用卡，❌不收 OKICA，免预约）；利木津 ¥900 须先购票',
+        strictness: '多班可选 · 有兜底'
+      },
+      {
+        day: 'Day 2',
+        route: '北谷 ↔ 万座毛 / 古宇利岛 / 备濑林道',
+        busName: 'Klook 北部观光巴士（北谷上车）或 Klook 8 小时中文包车',
+        boarding: '北谷指定集合点（常见美国村 / Vessel / Hilton 周边，以 Klook 凭证为准）；包车直接酒店大堂',
+        schedule: '跟团每天仅 1 班（约 09:15–09:30 北谷接人，务必提前 15 分钟到达！）；包车可自定 10:00 出发',
+        alight: '17:30–18:00 送回北谷美国村',
+        pay: 'Klook 提前网付（跟团请选「不含水族馆门票」套餐）',
+        strictness: '⚠️ 跟团仅1班 · 需严守时'
+      },
+      {
+        day: 'Day 3',
+        route: '北谷 ↔ 恩纳青之洞窟（前兼久港）',
+        busName: 'Klook / KKday 青之洞窟乘船浮潜（含北谷免费接送）',
+        boarding: '「北谷町观光协会（Chatan Tourist Information Center）」门口',
+        schedule: '11:05 接驳车发车（10:50 到即可！）→ 15:00 送回北谷',
+        alight: '北谷町观光协会原地上落',
+        pay: '提前网付（含免费 5mm 防寒衣与船费）',
+        strictness: '10:00 轻松出门'
+      },
+      {
+        day: 'Day 4',
+        route: '北谷 → 那霸市区（旭桥 / 县厅前）',
+        busName: '机场利木津 Area A（最舒适） / 120·28·43 路公交 / GO 打车',
+        boarding: '利木津在「LEQU Okinawa Chatan 酒店门口」；120/28 路在 58 号国道「美浜アメリカンビレッジ入口（南行往那霸）」',
+        schedule: '利木津约 10:44 发车（约 11:30 到那霸巴士总站）；120/28 路每 15–30 分合计一班',
+        alight: '那霸巴士总站（旭桥站）或县厅北口',
+        pay: '利木津 ¥900（酒店前台/线上预购）；120 路约 ¥700–800（现金/Suica）',
+        strictness: '10:00 退房 · 有 40 分 Buffer'
+      },
+      {
+        day: 'Day 4',
+        route: '那霸市区 ↔ 首里城（穿琉球服）',
+        busName: 'Yui Rail 冲绳单轨电车',
+        boarding: '旭桥 / 县厅前 / 美荣桥 / 牧志站 → 往「てだこ浦西」方向',
+        schedule: '每 7–10 分钟一班，全天高频免卡点',
+        alight: '「首里站（Shuri）」（县厅前出发 15 分钟，出站打车 3 分钟或步行 12 分钟到首里琉染/守礼门）',
+        pay: '¥300（支持 Apple Pay Suica / OKICA / 信用卡拍卡）',
+        strictness: '随到随坐'
+      },
+      {
+        day: 'Day 5',
+        route: '那霸市区 ↔ 庆良间赏鲸海域',
+        busName: 'Klook 下午场赏鲸船（含酒店接送或打车 5 分到泊港）',
+        boarding: '酒店门口接送，或直接前往「泊港北岸 / 三重城港」（依 Klook 凭证为准）',
+        schedule: '12:30 集合签到 → 13:00–13:15 开船 → 16:30 返港（上午可 10:00 睡饱慢慢吃午饭！）',
+        alight: '原码头 / 送回那霸市区',
+        pay: 'Klook 提前网付',
+        strictness: '10:00 轻松出门'
+      },
+      {
+        day: 'Day 6',
+        route: '那霸 ↔ 知念岬 + 玉泉洞 + 濑长岛',
+        busName: '首选：Klook 南部一日游（09:30 发车）；返程可脱团坐 Tokyo Bus TK02',
+        boarding: 'Klook 多在「县厅前 Palette Kumoji / 琉贸百货前」集合（09:15 到！）；若选公交去玉泉洞则是那霸巴士总站【11 号站台】54/83 路（10:25 班次）',
+        schedule: 'Klook 南部团仅早上一班（09:30 发车）；濑长岛返程 TK02 每 30–60 分一班至 21:00 后！',
+        alight: 'TK02 在「濑长岛酒店前」上车 → 坐至「国际通入口（国際通り入口）」',
+        pay: 'TK02 支持 Visa/Mastercard 拍卡或现金（❌不建议刷 Suica/OKICA）',
+        strictness: '⚠️ 跟团 09:15 严守时 · 返程自由'
+      },
+      {
+        day: 'Day 7',
+        route: '那霸 ↔ 浦添 PARCO CITY（Chiikawa 双圣地！）',
+        busName: 'Karry Kanko 直达穿梭巴士 / 385 路公交 / 回程建议打车',
+        boarding: '⚠️ 避坑：坐单轨到歌町站走左侧楼梯下到【330 国道大马路有顶站台「おもろまち駅前」】（别进站前转盘！）；385 路在那霸巴士总站【2 号站台】/ 县厅北口',
+        schedule: 'Karry Kanko 去程：10:52、11:38、12:38、13:33；返程：13:10、15:10、16:20、17:30、18:45',
+        alight: '「San-A PARCO CITY」正门',
+        pay: '⚠️ Karry Kanko ¥300【仅收现金，不收 Suica/OKICA！】；385 路可刷 IC 卡',
+        strictness: '10:00 轻松出门 · 稳赶 10:52'
+      },
+      {
+        day: 'Day 8',
+        route: '那霸酒店 → 波上宫 → 那霸机场',
+        busName: '短途打车（波上宫）+ Yui Rail 单轨直达机场',
+        boarding: '旭桥 / 县厅前 / 美荣桥单轨站 → 往「那霸机场」方向',
+        schedule: '单轨每 7–10 分钟一班，11–14 分钟直达机场，0 堵车风险！建议 12:15 前抵国际航站楼',
+        alight: '「那霸机场站」（连廊步行约 5 分钟至国际航站楼 2F 办值机 + 逛机场 Chiikawa 店）',
+        pay: '¥270–300（Suica / 信用卡 / 现金）',
+        strictness: '10:00 退房 · 充裕不赶'
+      }
+    ];
+
+    const DAYS = [
+      {
+        day: 1,
+        date: '3/20',
+        weekday: '周六',
+        holidayNote: '春分三连休首日',
+        paceType: 'relaxed',
+        paceBadge: '14:00 落地 · 充足 Buffer',
+        region: '抵达 → 北谷美国村',
+        title: '落地留足 75 分钟缓冲 · 精准站台乘直达车看西海岸日落',
+        wakeUp: '14:00 落地那霸',
+        stay: '北谷美国村（第1晚）',
+        summary: '春秋 9C6245 14:00 落地后不赶急车，留足 75 分钟入境+买饭团+瞄一眼机场 Chiikawa 店，再去国内线 1F 5 号站台稳坐 15:40 的 TK05 北谷直达车（万一延误还有 15:50 的 120 路兜底）！',
+        stops: [
+          {
+            id: 'd1-airport',
+            time: '14:00 – 15:25',
+            name: '那霸机场入境 + 缓冲 Buffer（踩点 Chiikawa 机场店 & 吃饭团）',
+            tag: '75分钟宽裕缓冲',
+            reservation: '若选利木津巴士 Area A 需提前订票；选 TK05 / 120 路免预约',
+            needBook: false,
+            bookBadge: '留足 Buffer',
+            intro: '春秋 9C6245 降落那霸国际航站楼。今天故意不卡 14:10 的车，留出超宽裕的入境、取行李、换现金和吃下午茶时间！',
+            howToPlay: '入境后先去国际航站楼 2F 踩点「Chiikawa シーサーのおみやげやさん 那霸机场店」（2026.08 新开！先看一眼款式，Day 8 返程再大买免背行李）→ 走连廊到国内航站楼 1F 买现做「猪肉蛋饭团」垫肚子 → 15:25 前走到国内线 1F 室外巴士站台候车。',
+            transit: '📍【最推荐 · 免预约直达】国内航站楼 1F「5 号站台」乘 Tokyo Bus TK05（Chatan Direct Shuttle）：约 15:40–15:45 发车（下一班约 17:15），车程约 60 分钟直达「Chatan Gateway（美国村）」，¥1,000（现金/Suica/信用卡，❌不支持 OKICA）。\n📍【行李多直达酒店】国内航站楼 1F「1 号站台」乘机场利木津 Area A（约 15:40 档，¥900，提前在 Japan Bus Online 订票并先在一楼柜台换票），直达 LEQU 酒店门口（距 Vessel 步行 2 分钟）。\n📍【高频兜底】若错过直达车，就在同一处「5 号站台」坐 120 路公交（约 15:15、15:50 及后续每 30–40 分一班），至「美浜アメリカンビレッジ入口」下车步行 8 分钟。',
+            tips: '3/20 是日本三连休首日，下午 58 号国道往北谷方向容易略堵 15–20 分钟，所以晚餐不排死板预约店，轻松吃逛最舒服！'
+          },
+          {
+            id: 'd1-sunset',
+            time: '16:50 – 19:00',
+            name: '北谷美国村（American Village）& Sunset Beach 日落',
+            tag: '步行零换乘',
+            reservation: '无需预约',
+            needBook: false,
+            bookBadge: '免预约',
+            intro: '入住酒店放下行李，下楼就是彩色童话街区 Depot Island 与冲绳最浪漫的西海岸日落海滩。',
+            howToPlay: '17:45 左右散步至 Sunset Beach（3月下旬日落约 18:35–18:40）看橘子海日落，沿着海滨步道逛复古杂货店，吃一只 Blue Seal 盐味金楚糕雪糕！',
+            transit: '全程步行 3–8 分钟，再也不用坐车！',
+            tips: '3月海边傍晚微凉（约 17°C）且有海风，备一件轻薄防风外套。'
+          },
+          {
+            id: 'd1-dinner',
+            time: '19:00 – 21:00',
+            name: '晚餐：Taco Rice Cafe Kijimuna & 酒店展望大浴场',
+            tag: '放松收尾',
+            reservation: '免预约（随到随吃）',
+            needBook: false,
+            bookBadge: '免预约',
+            intro: '美国村 Depot Island 2F 的人气名店，滑嫩欧姆蛋盖在芝士肉酱米饭上，配冰爽青柠苏打超治愈。',
+            howToPlay: '吃完去旁边 AEON 北谷店买点次日早餐零食和防晒，回酒店泡顶楼展望大浴场，早点休息为明天北部日养精蓄锐！',
+            transit: '美国村内步行 5 分钟。',
+            tips: '若明天选「Klook 巴士团」，记得今晚把集合地点和早餐时间提前确认好！'
+          }
+        ]
+      },
+      {
+        day: 2,
+        date: '3/21',
+        weekday: '周日',
+        holidayNote: '春分の日（公假日）',
+        paceType: 'strict',
+        paceBadge: '⚠️ 仅此早起日①（或切换10点包车）',
+        region: '北部山原海岸（跳过水族馆！）',
+        title: '古宇利果冻海 + 备濑百年福木林道 · Klook 巴士或 10 点包车',
+        wakeUp: '巴士团 09:00 集合 / 包车 10:00 出发',
+        stay: '北谷美国村（第2晚）',
+        summary: '冲绳北部公交一天没几班且完全不到古宇利岛心形岩！所以今天用 Klook 解决：选「北谷上车巴士团」比住那霸多睡 45 分钟（需严守仅此一班的集合时间）；或者选「Klook 8小时中文包车」就能继续 10:00 睡饱出发！',
+        hasToggle: true,
+        toggleLabel: 'Day 2 出行方式切换',
+        variants: [
+          {
+            id: 'north-klook-bus',
+            name: '方案 A：Klook 北部巴士团（约 09:15 北谷上车 · 高性价比）',
+            badge: '严卡 1 班车 · 不买水族馆票',
+            stops: [
+              {
+                id: 'd2-bus-pickup',
+                time: '09:00 集合（09:15–09:30 发车）',
+                name: '严格准点集合：Klook 北部观光巴士（北谷上车点）',
+                tag: '⚠️ 一天仅一班',
+                reservation: '提前 3–4 周在 Klook 预订，务必选「含北谷美国村接送」+「不含水族馆门票」套餐！',
+                needBook: true,
+                bookBadge: '必须提前订',
+                intro: '因为你们前 3 晚住北谷，不用像住那霸的人那样 8 点赶去县厅前！巴士从那霸开到北谷正好约 09:15–09:30，多睡 45 分钟！',
+                howToPlay: '08:20 在酒店吃完早餐，09:00 提前 15 分钟到达 Klook 凭证指定的北谷集合点（常见为美国村北谷观光协会 / Vessel / Hilton / Chatan Gateway，务必以凭证为准）。',
+                transit: '📍【严卡时刻】观光巴士每天仅此一班、过时不候！下车后全程跟大巴移动，零换乘烦恼。',
+                tips: '⚠️ 预订 Klook 时一定看清条款：确认「北谷可上车（Pickup）」而不仅仅是「回程可下车（Drop-off）」！'
+              },
+              {
+                id: 'd2-manzamo-kouri',
+                time: '10:00 – 13:30',
+                name: '万座毛象鼻岩 → 古宇利跨海大桥 & 心形岩 & 虾虾饭',
+                tag: '北部精华',
+                reservation: '跟团免操心（万座毛门票约 ¥100 现场付或团含）',
+                needBook: false,
+                bookBadge: '随团直达',
+                intro: '先在万座毛悬崖步道拍 30 分钟海景大片，随后跨越翡翠色果冻海上的古宇利大桥，打卡浪漫心形岩并吃超火蒜蓉虾饭！',
+                howToPlay: '万座毛快拍不赶路 → 古宇利岛优先冲「KOURI SHRIMP 蒜蓉虾饭」或海滩边小店解决午餐，再下沙滩和心形岩合影。',
+                transit: 'Klook 巴士直达各景点停车场，下车即逛！',
+                tips: '3/21 是春分公休日，Kouri Shrimp 如排长队可改为买外带端到古宇利海滩边看海边吃，省出 30 分钟 Buffer！'
+              },
+              {
+                id: 'd2-bise',
+                time: '14:00 – 16:45',
+                name: '水族馆完美替代：备濑福木林道（Bise Fukugi）& 翡翠海滩',
+                tag: '零水族馆神操作',
+                reservation: '无需预约（林道免费，租单车约 ¥500/小时）',
+                needBook: false,
+                bookBadge: '自由漫步',
+                intro: '大巴在海洋博公园停留 2.5–3 小时给团友逛水族馆——你们完全不用买票进馆！走路 10 分钟就能溜进隔壁超治愈的 300 年绿荫隧道「备濑福木林道」！',
+                howToPlay: '下车后直接往海洋博公园北侧出口走（或坐园区电瓶车到翡翠海滩方向），穿过免费绝美的「翡翠海滩（Emerald Beach）」直抵备濑村！租双人单车或慢慢散步拍胶片写真、喝林道里的隐藏海景咖啡，16:30 悠闲走回大巴集合点！',
+                transit: '📍【精准步行衔接】海洋博公园 P7/中央口 → 步行约 10–12 分钟至备濑福木林道入口；记得定手机闹钟，提前 15 分钟返回大巴停车位！',
+                tips: '这套操作既享受了 Klook 一日游人均两百多的低价，又拥有 2.5 小时完全属于两人的慢节奏绿荫+海滩自由时间！'
+              },
+              {
+                id: 'd2-dinner',
+                time: '18:30 – 20:30',
+                name: '北谷晚餐：琉球の牛 烧肉 / Chaa-Boo 古民家阿古猪',
+                tag: '必吃正餐',
+                reservation: '⚠️ 3/21 周日极火爆，必须提前 3–4 周官网/TableCheck 订位！',
+                needBook: true,
+                bookBadge: '必须预约',
+                intro: '大巴约 17:45 送回北谷，回房洗漱换衣留足 45 分钟 Buffer，晚上大口炫顶级冲绳和牛烧肉！',
+                howToPlay: '「琉球の牛 北谷店」就在美国村步行圈；想吃阿古猪可打车 5 分钟去古民家「Chaa-Boo」。',
+                transit: '美国村步行或起步价打车。',
+                tips: '记得预约 18:30 或 19:00，给回程交通留出堵车缓冲！'
+              }
+            ]
+          },
+          {
+            id: 'north-charter',
+            name: '方案 B：Klook 8小时中文包车（10:00 睡饱大堂出发 · 零早起！）',
+            badge: '10:00 出门 · 100% 自由',
+            stops: [
+              {
+                id: 'd2-charter-go',
+                time: '10:00 – 18:00',
+                name: '10:00 酒店大堂出发：万座毛 → 古宇利岛 → 备濑福木林道（私人定制）',
+                tag: '极致悠闲',
+                reservation: '提前 2–4 周在 Klook 预订「冲绳8小时中文包车」（两人分摊约 ¥700–900/人）',
+                needBook: true,
+                bookBadge: '提前订包车',
+                intro: '如果实在不想 9 点出门也不想迁就大巴团时间，两人拼一台 Klook 8 小时中文包车是无自驾最爽的方式！完全跳过水族馆，想在哪个海边发呆就多待半小时！',
+                howToPlay: '10:00 酒店大堂上车 → 10:40 万座毛（40分钟）→ 12:15 古宇利大桥 + Kouri Shrimp 午餐 + 心形岩（2小时）→ 14:45 备濑福木林道骑车 + 海边咖啡 + 翡翠海滩（2小时）→ 17:00 返程，18:00 稳回北谷吃烧肉！',
+                transit: '📍门到门专属专车，行李外套随车放，零等车零暴晒！',
+                tips: '提前在微信/平台和司机确认：不去水族馆、多留时间给古宇利岛和备濑福木林道！晚餐同样提前订 18:30 的琉球の牛。'
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 3,
+        date: '3/22',
+        weekday: '周一',
+        holidayNote: '振替休日（补假）',
+        paceType: 'relaxed',
+        paceBadge: '10:00 悠闲出门',
+        region: '恩纳青之洞窟 ↔ 北谷慢生活',
+        title: '10 点海边咖啡 → 11:05 北谷专车接送「青之洞窟」浮潜',
+        wakeUp: '10:00 出门',
+        stay: '北谷美国村（第3晚）',
+        summary: '完美符合 10 点出门！睡到自然醒去海堤喝手冲咖啡，10:50 溜达到北谷观光协会坐免费接驳车出海浮潜（提供 5mm 保暖防寒衣），下午 3 点就回酒店休息，节奏超级舒服！',
+        hasToggle: true,
+        toggleLabel: 'Day 3 玩法切换',
+        variants: [
+          {
+            id: 'snorkel',
+            name: '方案 A：青之洞窟乘船浮潜（11:05 北谷接送 · 推荐！）',
+            badge: '10:00 出门 + 5mm防寒衣',
+            stops: [
+              {
+                id: 'd3-coffee',
+                time: '10:00 – 10:45',
+                name: '海滨早午餐：ZHYVAGO COFFEE WORKS',
+                tag: '慢享上午',
+                reservation: '免预约',
+                needBook: false,
+                bookBadge: '免预约',
+                intro: '推门就是海堤的美式复古咖啡馆，点一杯海盐拿铁配肉桂卷，慢慢醒神。',
+                howToPlay: '出门前先把泳衣穿在衣服里面，背上装有干浴巾、干爽换洗衣物和防风外套的包包即可！',
+                transit: '北谷酒店步行 5 分钟，逛完步行 5 分钟即达浮潜接送点。',
+                tips: '近视的女生建议戴日抛隐形眼镜，或提前向 Klook 浮潜商家备注需要「有度数的面镜」！'
+              },
+              {
+                id: 'd3-bluecave',
+                time: '10:50 集合（11:05 发车）– 15:00',
+                name: '恩纳「青之洞窟 Blue Cave」乘船浮潜（Klook 北谷接送半日团）',
+                tag: '高光体验',
+                reservation: '提前 2–4 周在 Klook / KKday 预订（选「含北谷接送」+「乘船方案 Boat Entry」）',
+                needBook: true,
+                bookBadge: '提前预约',
+                intro: '3月海水透明度比盛夏还高！免费穿 5mm 全身防寒潜水衣下水并不冷，乘船 10 分钟直达洞口，免去穿潜水服爬 100 级陡梯的痛苦！',
+                howToPlay: '11:05 上专车 → 12:10 抵前兼久渔港换防寒衣 → 乘船进蓝洞浮潜 40 分钟喂热带鱼+水中拍照 → 港口洗热水澡吹干头发 → 约 15:00 送回北谷。',
+                transit: '📍【精准上车点】「北谷町观光协会（Chatan Tourist Information Center）」门口（留 15 分钟提前量，10:50 到绝不慌！）。',
+                tips: '⚠️ 接驳车严禁湿身乘坐，必须换全套干爽衣服上车；上船后立刻披防风外套保暖。如遇风浪青洞关闭，船家会改去平静珊瑚礁或免费取消。'
+              },
+              {
+                id: 'd3-seawall',
+                time: '15:00 – 19:30',
+                name: '酒店午休 Buffer（1.5h）→ 宫城海岸日落 + 浜屋冲绳面',
+                tag: '松弛收尾',
+                reservation: '免预约（浜屋仅收现金）',
+                needBook: false,
+                bookBadge: '免预约',
+                intro: '浮潜回来不急着赶场，在酒店彻底补妆躺平 1.5 小时！16:45 散步去充满冲浪文化的涂鸦海堤「砂边海堤」看日落。',
+                howToPlay: '沿着海岸看晚霞拍剪影，18:00 左右在海堤旁的传奇老店「浜屋（Hamaya）」吃一碗热乎乎的软骨排骨面暖胃！',
+                transit: '从美国村沿海岸线散步约 18–20 分钟，或打车 5 分钟（约 ¥600）。',
+                tips: '浜屋是自助购票机点单、仅收现金，建议 18:30 前抵达避免汤头售罄！'
+              }
+            ]
+          },
+          {
+            id: 'dry',
+            name: '方案 B：不下水 · 10:00 读谷村悬崖咖啡 & 陶艺美学',
+            badge: '怕冷/生理期友好',
+            stops: [
+              {
+                id: 'd3-banta',
+                time: '10:00 – 13:00',
+                name: '星野集团 BANTA CAFE & 残波岬灯塔',
+                tag: '悬崖海景',
+                reservation: '免预约',
+                needBook: false,
+                bookBadge: '免预约',
+                intro: '直接建在珊瑚礁悬崖上的绝美海景咖啡馆，有海边发呆榻榻米凉亭，3月海风吹着太惬意！',
+                howToPlay: '10:00 酒店打车出发，10:30 轻松抢到海边榻榻米 C 位，喝热带泡泡苏打配吐司，顺道打卡白色残波岬灯塔。',
+                transit: '📍从北谷用 GO App / 酒店前台叫车约 25 分钟（¥3,500–4,200 两人平摊，比坐 28 路公交换乘省 1.5 小时！）。',
+                tips: '上午 10:30–11:30 是最容易坐到海景第一排的时间段。'
+              },
+              {
+                id: 'd3-yachimun',
+                time: '13:30 – 16:30',
+                name: '读谷村「Yachimun 之里」陶艺村 → 返回北谷看日落',
+                tag: '文艺手作',
+                reservation: '免预约',
+                needBook: false,
+                bookBadge: '免预约',
+                intro: '隐匿在绿荫红瓦间的传统登窑与独立陶艺工坊，满满冲绳匠人气息。',
+                howToPlay: '逛北窑挑选喜欢的咖啡杯碟，在村里木屋咖啡馆吃甜点；16:00 打车回北谷砂边海堤看日落+吃晚餐。',
+                transit: 'BANTA CAFE 打车 15 分钟即达；返程用 GO App 叫车回北谷约 25 分钟。',
+                tips: '许多小工坊只收日元现金，瓷器可请店家妥善气泡纸打包。'
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 4,
+        date: '3/23',
+        weekday: '周二',
+        holidayNote: '平日人少 · 👘 琉球服高光日！',
+        paceType: 'relaxed',
+        paceBadge: '10:00 退房 · 精准班车',
+        region: '北谷 → 那霸 · 琉球服 + 首里城',
+        title: '10 点坐直达巴士回那霸 · 穿红型琉球服漫步全新首里城！',
+        wakeUp: '10:00 退房出门',
+        stay: '那霸单轨枢纽（第1晚）',
+        summary: '三连休结束、周二人流骤减！10:00 退房后从容坐 10:44 利木津巴士回那霸存行李，下午换上华丽正宗的琉球传统服饰（琉装），打卡刚刚重建开放的朱红首里城正殿与 500 年金城町石叠道！',
+        stops: [
+          {
+            id: 'd4-transfer',
+            time: '10:00 – 12:15',
+            name: '北谷退房 → 精准巴士回那霸存行李 + 轻食缓冲',
+            tag: '丝滑换酒店',
+            reservation: '利木津巴士建议提前 1–2 周订票（或在酒店前台提前 1 天购买）',
+            needBook: true,
+            bookBadge: '稳坐 10:44 班车',
+            intro: '10:00 退房后有足足 40 分钟从容步行到站台，避开早高峰堵车，舒舒服服进那霸！',
+            howToPlay: '抵达那霸后先去单轨旁酒店免费寄存大行李箱，顺便在周边轻松吃个轻食/拉面/咖啡当午餐，12:30 轻装坐单轨出发去首里！',
+            transit: '📍【最省力 · 推荐】步行至「LEQU Okinawa Chatan 酒店门口」乘机场利木津巴士 Area A：约 10:44 发车 → 约 11:30 抵达「旭桥站 / 那霸巴士总站」（¥900，行李放车底！）。\n📍【高频兜底】若想更早或晚点走，步行至 58 号国道「美浜アメリカンビレッジ入口（往那霸南行方向）」，乘 120 路或 28 路（合计每 15–30 分一班，约 50 分钟到县厅北口/旭桥，现金或 Suica）。\n📍【极致懒人】两只大箱直接酒店门口用 GO App 打车门到门到那霸酒店（约 35 分钟，¥4,200 左右两人分摊超香！）。',
+            tips: '⚠️ 下午穿琉球服吃重油汤面不方便且容易弄脏衣服，建议上午换完酒店先吃饱轻食再去变装！'
+          },
+          {
+            id: 'd4-ryuso',
+            time: '12:45 – 16:45',
+            name: '👘 琉球服（琉装 Ryuso）换装体验 + 全新首里城正殿 + 金城町石叠道',
+            tag: '必拍高光',
+            reservation: '⚠️ 双重必约：① 琉装租赁提前 2–4 周预约；② 首里城新正殿 3 月门票于 2027/01/01 北京时间 12:00 在 Webket 开抢！',
+            needBook: true,
+            bookBadge: '琉装+首里城必约',
+            intro: '首里城正殿已于 2026 年 11 月 23 日历时 7 年浴火重生重新开放！穿着色彩明艳的冲绳传统「红型（Bingata）」琉球贵族服饰，走在朱红漆光的守礼门、全新正殿与 500 年古石板道上，氛围感直接封神！',
+            howToPlay: '【琉装推荐 2 选 1】\n① 首选省腿：预约首里城旁老字号红型工坊「首里琉染（Shuri Ryusen，9:00–18:00 全年无休，距守礼门仅步行 7–10 分钟！）」或首里周边琉装工作室 → 换装+盘发约 30 分钟 → 直接步行拍守礼门、园比屋武御岳石门 → 按预约时段（建议订 14:00 或 14:30 的 30 分钟时段，¥1,000）进入全新首里城正殿内部参观 → 缓步下山拍古朴的「金城町石叠道」和大榕树 → 约 16:30 还衣（还有余力可在首里琉染加玩 50 分钟珊瑚拓染手帕！）。\n② 备选款式最全：在 Klook 预约国际通/牧志站旁的「Rental Ryuso Veni」或「琉球美ら美人 Chura Bijin」（10:00–19:00，含花笠发饰与全套配饰，18:30 前归还），换装后坐单轨 10 分钟或打车 12 分钟到首里城！',
+            transit: '📍【高频单轨免等车】乘 Yui Rail 单轨（每 7–10 分钟一班）至「首里站（Shuri）」（县厅前出发 15 分钟，¥300，支持 Suica/信用卡），出站打车 3 分钟（起步价）或步行 12 分钟直达首里琉染/守礼门！',
+            tips: '⚠️ 换装提示：里面穿低领轻薄打底衫方便穿脱；首里城冬季开放至 18:00（正殿最后入场 17:00），穿草履走石叠道注意防滑慢慢走！'
+          },
+          {
+            id: 'd4-tsuboya',
+            time: '17:00 – 20:00',
+            name: '壶屋通（Yachimun Street）淘陶器 → EIBUN 冲绳面 / 国际通屋台村',
+            tag: '文艺夜生活',
+            reservation: '免预约',
+            needBook: false,
+            bookBadge: '免预约',
+            intro: '脱下琉装换回舒适便服，坐单轨 10 分钟回到牧志站，漫步充满生活美学的冲绳陶瓷老街。',
+            howToPlay: '17:10–18:10 逛壶屋通宝藏陶瓷选物店（guma guwa / 育陶园，注意多数店 18:00–18:30 关门！）→ 晚餐去旁边的法餐主厨创意冲绳面「EIBUN」或热闹的「国际通屋台村」喝一杯 Orion 生啤配冲绳小菜！',
+            transit: '首里站乘 Yui Rail 单轨 10 分钟至「牧志站」，步行 8 分钟即达壶屋通，逛完步行回国际通/酒店。',
+            tips: '如果想买精致手绘陶瓷杯子，可以留到今天或最后两天顺路带回！'
+          }
+        ]
+      },
+      {
+        day: 5,
+        date: '3/24',
+        weekday: '周三',
+        holidayNote: '3月限定高光 · 下午出海不用早起！',
+        paceType: 'relaxed',
+        paceBadge: '10:00 悠闲出门',
+        region: '那霸老店 → 下午场庆良间赏鲸',
+        title: '10 点出门吃传奇首里荞麦面 → 13:00 下午场出海追座头鲸！',
+        wakeUp: '10:00 出门',
+        stay: '那霸单轨枢纽（第2晚）',
+        summary: '超贴心发现：Klook 庆良间赏鲸船有【13:00 下午场】，且座头鲸发现率与上午一样高达 90%+，阳光还好拍照！上午睡饱先去把周三营业的传奇「首里荞麦面」吃掉，12:30 从容登船出海！',
+        hasToggle: true,
+        toggleLabel: 'Day 5 出海节奏切换',
+        variants: [
+          {
+            id: 'whale-afternoon',
+            name: '方案 A：10:00 出门 + 13:00 下午场赏鲸船（零早起 · 推荐！）',
+            badge: '睡饱吃面再出海',
+            stops: [
+              {
+                id: 'd5-morning-soba',
+                time: '10:30 – 12:00',
+                name: '上午慢逛 & 抢吃传奇「首里荞麦面（Shuri Soba）」（或牧志公设市场）',
+                tag: '周三完美营业',
+                reservation: '首里荞麦面不接受预约（11:30 开门，周四/周日公休，周三正好开！）',
+                needBook: false,
+                bookBadge: '11:15 去排队',
+                intro: '睡到自然醒再出门！那霸最难吃到的手工清汤冲绳面名店每天 11:30 开门、经常 13:30 售罄，排在赏鲸前当早午餐刚刚好！',
+                howToPlay: '10:45 坐单轨至「首里站」步行 4 分钟，11:15 左右抵达排第一轮，11:30 吃上热乎乎的手工荞麦面配炊饭（只收现金）；吃完约 12:00 立刻吞一颗晕船药，坐单轨或打车前往码头！*(如果嫌再去一次首里麻烦，也可在牧志第一公设市场吃现挑海鲜或美荣桥周边咖啡馆慢慢吃早午餐！)*',
+                transit: '📍单轨 15 分钟往返首里站；吃饱后从首里直接打车 15 分钟直达泊港/三重城港，留足 20 分钟 Buffer！',
+                tips: '出海前不要吃太油腻或太撑，吃一碗清爽的冲绳清汤面反而最不容易晕船！'
+              },
+              {
+                id: 'd5-whale-pm',
+                time: '12:30 集合（13:00 开船）– 16:30',
+                name: 'Klook 下午场：庆良间诸岛座头鲸观赏半日游（90%+ 偶遇率！）',
+                tag: '3月年度限定',
+                reservation: '⚠️ 提前 2–4 周在 Klook 预订「那霸出发 13:00 下午场赏鲸（含接送或港口集合）」',
+                needBook: true,
+                bookBadge: '必须提前订',
+                intro: '每年 12 月底至 4 月初座头鲸妈妈会带宝宝游来冲绳海域，3 月下旬是赏鲸末班车！午后阳光正高，拍碧蓝海水与巨大鲸尾跃出海面巨出片！',
+                howToPlay: '12:30 抵达指定港口签到（通常为那霸三重城港或泊港，如订含酒店接送套餐则按凭证时间在酒店大堂上车）→ 13:00 启航寻找座头鲸 → 近距离震撼观鲸约 1 小时 → 16:30 左右返港！',
+                transit: '📍泊港距美荣桥站步行 10 分钟；三重城港距旭桥站打车仅 5 分钟（¥600–800），绝不奔波！',
+                tips: '⚠️ 重要提醒：3 月下午海风通常比上午稍大、船会偏晃，上船前 30–60 分钟务必吃日本晕船药（药妆店买 Aneron！）+ 穿防风冲锋衣！若因海况取消全额退款，立刻把 Day 7 PARCO 室内购物挪到今天！'
+              },
+              {
+                id: 'd5-agu',
+                time: '18:30 – 20:30',
+                name: '酒店小憩 Buffer → 那霸正宗阿古猪涮涮锅',
+                tag: '暖胃必吃',
+                reservation: '⚠️ 必须提前 2–4 周预约（まつもと / 中山 Nakayama / 金武 Kinbutsu）！',
+                needBook: true,
+                bookBadge: '必须预约',
+                intro: '16:30 返港回酒店泡热水澡休息足足 1.5 小时，晚上大吃一顿鲜甜轻盈的冲绳黑猪阿古猪涮涮锅配杂炊粥！',
+                howToPlay: '先涮薄切五花配柚子醋和海葡萄，最后用浓缩猪骨蔬菜高汤煮杂炊粥，幸福感爆棚！',
+                transit: '美荣桥 / 县厅前步行圈内门店，吃完溜达回酒店。',
+                tips: '名店「中山 Nakayama」「金武 Kinbutsu」「Ocean Boo!」均支持在 KKday/Klook/AutoReserve 线上中文订座。'
+              }
+            ]
+          },
+          {
+            id: 'zamami-morning',
+            name: '方案 B：早起登岛控 · 泊港 09:00 高速船登「座间味岛」+ 岛上赏鲸',
+            badge: '⚠️ 严卡 09:00 船班',
+            stops: [
+              {
+                id: 'd5-ferry-early',
+                time: '08:20 抵达泊港（09:00 开船）– 17:00',
+                name: 'Queen Zamami 高速船登「座间味岛」（岛上赏鲸 + 阿真海滩找海龟）',
+                tag: '深度离岛',
+                reservation: '⚠️ 船票务必于 2027/02/24（提前整 1 个月）官网抢票！岛上赏鲸提前 1 天 17:00 前预约',
+                needBook: true,
+                bookBadge: '提前1个月抢船票',
+                intro: '如果你不怕早起 1 天且特别想踏上世界级透明度的离岛白沙滩，座间味岛有陆地瞭望员定位鲸鱼群，命中率天花板！',
+                howToPlay: '08:20 到泊港北岸取票 → 09:00 坐 50 分钟高速船登岛 → 坐岛上村营小巴去古座间味/阿真海滩 & 高月山展望台 → 参加岛上 2 小时赏鲸船 → 乘 16:00/17:00 末班船回那霸，晚上同样吃阿古猪！',
+                transit: '📍美荣桥站步行 10 分钟或县厅前打车 5 分钟到泊港（Tomarin）；当天早上 08:00 务必查官网确认不停航再出门！',
+                tips: '岛上多收现金，切记紧盯下午回程末班船时间！'
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 6,
+        date: '3/25',
+        weekday: '周四',
+        holidayNote: '平日 · 南部治愈海岸',
+        paceType: 'strict',
+        paceBadge: '⚠️ 09:15 集合（或切换 10:25 公交）',
+        region: '南城知念岬 + 玉泉洞 → 濑长岛日落',
+        title: 'Klook 南部一日游省心全包 → 濑长岛脱团追日落坐 TK02 返程！',
+        wakeUp: 'Klook 团 09:15 集合 / 公交版 10:00 出门',
+        stay: '那霸单轨枢纽（第3晚）',
+        summary: '冲绳南部公交班次稀疏且各景点互不连通！报一个 09:30 发车的 Klook 南部一日游（只比 10 点早半小时！）就能丝滑串起知念岬、玉泉洞、糸满鱼市场与濑长岛；傍晚用每 30–60 分钟一班的 Tokyo Bus TK02 轻松回国际通！',
+        hasToggle: true,
+        toggleLabel: 'Day 6 出行方式切换',
+        variants: [
+          {
+            id: 'south-klook',
+            name: '方案 A：Klook 南部经典一日游（09:30 发车 · 最省心不绕路！）',
+            badge: '只比10点早半小时',
+            stops: [
+              {
+                id: 'd6-klook-meet',
+                time: '09:15 集合（09:30 准时发车）',
+                name: '严格准点集合：Klook 冲绳南部经典一日游',
+                tag: '⚠️ 一天仅一班',
+                reservation: '提前 2–3 周在 Klook 预订「南部一日游（知念岬 + 冲绳世界玉泉洞 + 糸满鱼市场 + 濑长岛）」',
+                needBook: true,
+                bookBadge: '必须提前订',
+                intro: '相比北部 8 点出门，南部一日游通常 09:30 才发车，温柔太多！而且住县厅前/旭桥的话，下楼走 2 分钟就到集合点！',
+                howToPlay: '09:15 提前抵达「县厅前 Palette Kumoji / 琉贸百货前」（具体以 Klook 凭证为准）签到上车。',
+                transit: '📍【严卡集合】导游 09:30 准时发车不等迟到者！上车后即可补觉看海。',
+                tips: '提前问一下导游：最后停靠「濑长岛」时能否现场签字脱团，留下来慢慢看日落再自己坐 TK02 回那霸！'
+              },
+              {
+                id: 'd6-chinen-okworld',
+                time: '10:15 – 15:30',
+                name: '知念岬公园（270°果冻海）+ 冲绳世界玉泉洞 + 糸满鱼市场海鲜',
+                tag: '南部精华三连',
+                reservation: '随团直达',
+                needBook: false,
+                bookBadge: '一车全包',
+                intro: '270° 太平洋渐变果冻海「知念岬」→ 30 万年地下钟乳石奇观「玉泉洞」与红瓦琉球王国城下町（里面还有平价琉球服快拍和超震撼太鼓表演！）→ 在糸满鱼市场吃现开海胆、生鱼片与龙虾盖饭！',
+                howToPlay: '跟着节奏轻松逛拍，全程不用算公交转车，也没有购物压力。',
+                transit: 'Klook 专车无缝接送。',
+                tips: '知念岬风大无遮蔽，戴墨镜涂防晒；玉泉洞内湿滑穿防滑运动鞋！'
+              },
+              {
+                id: 'd6-senaga-tk02',
+                time: '16:15 – 19:00',
+                name: '濑长岛 Umikaji Terrace（幸福松饼 + 日落看飞机）→ TK02 返程',
+                tag: '精准班车返程',
+                reservation: '⚠️「幸福松饼」露台位提前 2 周官网抢约；TK02 巴士免预约',
+                needBook: true,
+                bookBadge: '松饼需预约',
+                intro: '纯白希腊风阶梯海滨街区，正对那霸机场跑道，每隔几分钟就有飞机贴海起降，傍晚落日绝美！',
+                howToPlay: '如果跟团脱团，可以从容待到 18:45 看完完整落日+亮灯夜景，吃一份蓬松云朵「幸福松饼」或意大利冰淇淋再悠闲搭巴士回酒店！',
+                transit: '📍【精准返程班车】在「濑长岛酒店前（瀬長島ホテル前）」站台乘 Tokyo Bus TK02（Umikaji Liner）：每 30–60 分钟一班一直开到 21:00 后！直达「国际通入口（国際通り入口）」（约 30 分钟，约 ¥300–400）。\n⚠️ 支付注意：TK02 完美支持 Visa/Mastercard 信用卡拍卡或现金（从后门上车抽整理券、前门付），❌不建议依赖 Suica/OKICA！',
+                tips: '如果当天想顺路逛 Ashibinaa 奥特莱斯，也是同一辆 TK02 往南坐仅 10 分钟即达！'
+              }
+            ]
+          },
+          {
+            id: 'south-diy-10am',
+            name: '方案 B：坚持 10:00 出门 · 乘 10:25 公交 54/83 路去 Gangala 之谷 + 浜辺の茶屋',
+            badge: '10:00 晚起 · 精准公交时刻',
+            stops: [
+              {
+                id: 'd6-bus54',
+                time: '10:00 出门 → 10:25 班车（11:30 抵达）',
+                name: '那霸巴士总站【11 号站台】→ 54 路 / 83 路直达 Gangala 之谷',
+                tag: '⚠️ 精准公交班次',
+                reservation: '⚠️ Gangala 之谷必须提前官网预约【12:00 场次】导览！',
+                needBook: true,
+                bookBadge: '必约 12:00 场',
+                intro: '想睡到 10 点又不想跟团？这班 10:25 的公交完美衔接 Gangala 之谷 12:00 的太古钟乳洞峡谷导览！',
+                howToPlay: '10:00 从酒店出发，10:15 前到「那霸巴士总站（旭桥站）11 号站台」候车 → 乘约 10:25 发车的琉球巴士 54 路或 83 路（约 60 分钟，支持现金/Suica）→ 至「玉泉洞前」下车步行 2 分钟即达 Cave Cafe 洞穴咖啡馆签到！',
+                transit: '📍【时刻提醒】54/83 路班次较少（上午中午约 09:00、10:25、11:20、12:30），务必提前 10 分钟在 11 号站台核对当天电子屏！',
+                tips: '12:00–13:20 徒步游览史前大榕树峡谷 → 13:30 门口打车 10 分钟去网红海窗咖啡「浜辺の茶屋」发呆看海 → 16:00 打车去濑长岛看日落，最后坐 TK02 回国际通！'
+              }
+            ]
+          }
+        ]
+      },
+      {
+        day: 7,
+        date: '3/26',
+        weekday: '周五',
+        holidayNote: '购物主战日 · 🎀 Chiikawa 圣地！',
+        paceType: 'relaxed',
+        paceBadge: '10:00 出门 · 稳赶 10:52 专线',
+        region: '浦添 PARCO CITY → 那霸购物圈',
+        title: 'Chiikawa 餐厅 + 狮萨伴手礼旗舰店 + 最后两天疯狂买买买！',
+        wakeUp: '10:00 出门',
+        stay: '那霸单轨枢纽（第4晚）',
+        summary: '最后两天全部留在那霸近郊轻松购物！10:00 出门坐单轨去歌町站，稳稳赶上 10:52 的 Karry Kanko 直达专线（记住⚠️只收现金+别在转盘里等！），一站打卡 2026 新开的 Chiikawa 餐厅和 3F 狮萨商店！',
+        stops: [
+          {
+            id: 'd7-bus-parco',
+            time: '10:00 – 11:15',
+            name: '精准乘车去 PARCO CITY：歌町站 10:52 Karry Kanko 直达专线',
+            tag: '⚠️ 站台与现金避坑',
+            reservation: '巴士免预约（先到先得）',
+            needBook: false,
+            bookBadge: '备好 ¥300 现金',
+            intro: '10:00 慢悠悠出门坐单轨到歌町站（约 10 分钟），留出足足 30 分钟 Buffer 买杯咖啡并找到正确的马路边站台！',
+            howToPlay: '出「歌町站（Omoromachi）」走左侧楼梯下到 330 号国道大马路边的有顶站台「おもろまち駅前」（切记不要去站前广场转盘里等！），搭乘 10:52 发车的 Karry Kanko 专线（错过下一班是 11:38、12:38、13:33），约 20 分钟直达 PARCO CITY 正门！',
+            transit: '📍【精准时刻表（Karry Kanko 专线）】\n• 去程（歌町 → PARCO）：10:52 / 11:38 / 12:38 / 13:33 / 15:35 / 16:45 / 17:55\n• 返程（PARCO → 歌町）：11:15 / 12:15 / 13:10 / 15:10 / 16:20 / 17:30 / 18:45\n• ⚠️ 票价 ¥300【仅收现金！不收 Suica 和 OKICA！】\n📍【备选】也可从「那霸巴士总站 2 号站台 / 县厅北口 / 美荣桥站前」坐 385 路公交（可刷 IC 卡）；回程大包小包强烈建议直接打车回那霸酒店（15–20 分钟，约 ¥1,800–2,500 两人平摊！）。',
+            tips: '提前换好几个 ¥100 硬币或 ¥1,000 纸币，坐 Karry Kanko 最丝滑！'
+          },
+          {
+            id: 'd7-chiikawa',
+            time: '11:15 – 16:00',
+            name: 'SAN-A 浦添 PARCO CITY：Chiikawa 双圣地 + 海景扫货',
+            tag: 'Chiikawa 粉丝天堂',
+            reservation: '⚠️ 1F「Chiikawa Restaurant」务必提前在 KKday 抢预约餐券（建议订 12:30–13:30 时段）！',
+            needBook: true,
+            bookBadge: '餐厅必须预约',
+            intro: '整栋 300+ 店铺的海景大 Mall，更是冲绳 Chiikawa 核心圣地！',
+            howToPlay: '① 11:15 先冲 3F【シーサーのおみやげやさん（狮萨的伴手礼店）】：入手冲绳限定狮萨装扮吉伊/小八/乌萨奇娃娃、三味线系列、Orion 啤酒与梅干联名，和超大立体雕塑合影！\n② 12:30 按预约进入 1F【Chiikawa Restaurant（2026.02 全新开幕！）】：吃冲绳限定「晒黑狮萨塔可饭」与主题甜品，收餐厅限定周边！\n③ 14:00–16:00 逛 Loft、3COINS、BEAMS、药妆与日系女装，满 ¥5,000 带护照去退税柜台集中退税！',
+            transit: '全在 PARCO CITY 一栋楼内，吹空调看无敌海景，完全不累！',
+            tips: '建议自带 1–2 个大号折叠环保购物袋，扫货更轻松！'
+          },
+          {
+            id: 'd7-naha-shop',
+            time: '16:20 – 21:30',
+            name: '歌町 DFS 免税店 → 国际通 + 琉贸百货 + 唐吉诃德（伴手礼收官）',
+            tag: '终极补货',
+            reservation: '庆功晚餐烧肉建议提前订位',
+            needBook: false,
+            bookBadge: '就近放战利品',
+            intro: '16:20 坐 Karry Kanko 回歌町站逛直连的「T Galleria DFS 免税店」（买大牌护肤彩妆），或直接打车回那霸酒店把 PARCO 战利品先放下，轻装横扫国际通！',
+            howToPlay: '晚上逛御果子御殿（现烤红薯塔）、雪盐专卖店、琉贸百货、大国药妆/唐吉诃德（也有 Chiikawa 扭蛋和地域限定袜子零食），晚餐来一顿石垣牛烧肉（烧肉本部牧场）庆功，回酒店用真空压缩袋把 Chiikawa 娃娃和战利品装箱称重！',
+            transit: '歌町 ↔ 县厅前/牧志乘单轨 6 分钟；国际通全程步行。',
+            tips: '⚠️ 春秋航空手提行李管得严，今晚用酒店行李秤称好重量，超重立刻在春秋 App 提前加购托运行李额！'
+          }
+        ]
+      },
+      {
+        day: 8,
+        date: '3/27',
+        weekday: '周六',
+        holidayNote: '返程日 · 9C6246 15:00起飞',
+        paceType: 'relaxed',
+        paceBadge: '10:00 退房 · 15分直达机场',
+        region: '波上宫 → 那霸机场 → 上海',
+        title: '10 点退房祈福波上宫 → 单轨零堵车直达机场 + Chiikawa 最后捡漏',
+        wakeUp: '10:00 退房出门',
+        stay: '温暖的家（16:30 抵达浦东）',
+        summary: '15:00 起飞的返程航班超宽裕！10 点退房寄放行李去悬崖神社求御守，11:45 坐单轨 14 分钟零堵车直达那霸机场，办完托运还能再去 2F 机场 Chiikawa 分店最后补货！',
+        stops: [
+          {
+            id: 'd8-naminoue',
+            time: '10:00 – 11:15',
+            name: '波上宫（Naminoue Shrine）& 波之上海滩告别',
+            tag: '轻松祈福',
+            reservation: '无需预约',
+            needBook: false,
+            bookBadge: '免预约',
+            intro: '建在珊瑚礁海崖上的琉球八社之首，朱红色鸟居与碧海相映，为冲绳之旅画上温柔句号。',
+            howToPlay: '10:00 退房行李寄前台 → 打车 5 分钟到波上宫参拜，买超美的冲绳红型御守与小书包御守 → 到悬崖下海滩拍最后几张合照，11:15 从容回酒店拿箱子！',
+            transit: '📍从县厅前/旭桥打车仅 5–8 分钟（¥600–800），留出足足 30 分钟 Buffer！',
+            tips: '如果昨晚国际通有漏买的药妆，也可以 10:00 先顺手补买再走！'
+          },
+          {
+            id: 'd8-airport-final',
+            time: '11:45 – 15:00',
+            name: 'Yui Rail 单轨直达机场 → 值机 + Chiikawa 机场店捡漏 → 飞回上海',
+            tag: '零堵车收官',
+            reservation: '提前在春秋 App 确认托运行李额',
+            needBook: true,
+            bookBadge: '12:15 抵机场',
+            intro: '从那霸单轨站坐 Yui Rail 仅 11–14 分钟直达那霸机场（每 7–10 分钟一班，完全不怕周末塞车！）。',
+            howToPlay: '12:15 抵国际航站楼办理春秋 9C6246 托运（提前 2.5 小时超稳！）→ 逛国际航站楼 2F【Chiikawa シーサーのおみやげやさん 那霸机场店（2026.08 新开！）】最后捡漏 → 去国内线买现做猪肉蛋饭团当午餐 + 打包 oHacorte 水果塔带回上海 → 14:00 过安检，15:00 准时起飞！',
+            transit: '📍Yui Rail 单轨：旭桥（11分）/ 县厅前（12分）/ 美荣桥（14分）→ 那霸机场站（¥270–300，支持 Suica/信用卡/现金）。',
+            tips: '⚠️ Chiikawa 机场店与猪肉蛋饭团都在【安检前】，留出 45 分钟过安检和边检即可！'
+          }
+        ]
+      }
+    ];
+
+    const HOTELS = {
+      phase1: {
+        title: '前 3 晚：中部海景度假区（3/20 – 3/23）',
+        subtitle: '落地直达西海岸！逛吃步行零压力，北部一日游与青洞浮潜都比住那霸少坐 40 分钟车',
+        recommendedArea: '首选：北谷町「美国村」一带（TK05 / 利木津 / Klook 三重友好！）',
+        areaWhy: '没有自驾时，北谷美国村是冲绳中北部唯一能做到「下楼就有日落海滩 + 步行 5 分钟吃几十家餐厅咖啡 + TK05/利木津/120路直达 + Klook 浮潜/北部团固定接送点」的完美基地！',
+        options: [
+          {
+            id: 'vessel-campana',
+            name: '冲绳坎帕纳船舶酒店（Vessel Hotel Campana Okinawa）',
+            area: '北谷美国村 · Sunset Beach 零距离',
+            badge: '闺蜜首选',
+            price: '¥1,100 – ¥1,800 / 晚（两人平摊超值）',
+            transit: '距利木津巴士 LEQU 站仅步行 2 分钟、距 TK05 Chatan Gateway 步行约 6 分钟',
+            highlights: ['顶楼绝美海景展望大浴场，逛完街泡汤超治愈', '冲绳人气 Top 级海景自助早餐（含冲绳面/海葡萄/红薯）', '双床房空间宽敞，摊开两个 28 寸行李箱毫无压力'],
+            caution: '3/20–22 遇日本三连休涨价快，建议现在先锁可免费取消房型！'
+          },
+          {
+            id: 'lequ-chatan',
+            name: '冲绳北谷乐酷水疗度假酒店（LeQu Okinawa Chatan）',
+            area: '北谷美国村中心',
+            badge: '巴士门口直达',
+            price: '¥1,200 – ¥1,900 / 晚',
+            transit: '机场利木津巴士 Area A 就在酒店正门口上下客！Day 4 坐 10:44 班车回那霸零步行！',
+            highlights: ['现代治愈系高颜值装修，自带天然温泉大浴场', '顶楼无边海景泳池酒吧（视 3 月天气开放，超好拍）', '楼下就是 Depot Island 彩色街区与海景咖啡馆'],
+            caution: '顶楼泳池可能另付费，订房时选双床房并留意是否含早餐。'
+          },
+          {
+            id: 'lagent-chatan',
+            name: '冲绳北谷拉根特酒店（La\'gent Hotel Okinawa Chatan）',
+            area: '北谷美国村北侧（近宫城海岸）',
+            badge: '高性价比',
+            price: '¥750 – ¥1,200 / 晚',
+            transit: '机场利木津 Area A 设站直达，步行 8 分钟到美国村核心与观光协会集合点',
+            highlights: ['清新简约设计，房间干净舒适，预算友好', '到日落海滩和砂边海堤浜屋冲绳面都很近，门口有便利店', '省下房费升级 Day 2 Klook 私人包车或狂买 Chiikawa 超香！'],
+            caution: '无大浴场，走到美国村最南端需 10–12 分钟。'
+          },
+          {
+            id: 'monterey-onna',
+            name: '【恩纳备选】冲绳蒙特利水疗度假酒店（Hotel Monterey）',
+            area: '恩纳村 · Tiger Beach 私人沙滩',
+            badge: '纯躺平度假',
+            price: '¥1,600 – ¥2,600 / 晚',
+            transit: '机场利木津巴士 C/CD 线直达酒店大堂（约 70 分钟）',
+            highlights: ['全海景阳台房 + 私人白沙滩 + 室内恒温泳池温泉', '3月微凉天气也能在室内恒温泳池畅游', '门口周边有少量居酒屋与便利店'],
+            caution: '无车出行吃饭与 Klook 接送选择远不如北谷方便，仅适合只想待酒店发呆的人。'
+          }
+        ]
+      },
+      phase2: {
+        title: '后 4 晚：那霸市中心单轨枢纽（3/23 – 3/27）',
+        subtitle: '单轨 12 分钟到机场、7 分钟换乘去首里穿琉球服、下楼就是国际通买买买！',
+        recommendedArea: '首选：Yui Rail「旭桥站」「县厅前站」或「美荣桥站」',
+        areaWhy: '这三个相邻单轨站是无车党天堂：① 旭桥站直通那霸巴士总站（利木津下车+54/83路+385路起点）；② 县厅前站下楼就是琉贸百货与 Klook 一日游集合点；③ 美荣桥站步行 10 分钟到泊港赏鲸且紧邻阿古猪名店！',
+        options: [
+          {
+            id: 'rihga-royal',
+            name: '冲绳那霸丽嘉皇家格兰酒店（Rihga Royal Gran Okinawa）',
+            area: '旭桥站（Asahibashi）· 连廊直通！',
+            badge: '班车交通王者',
+            price: '¥1,200 – ¥1,800 / 晚',
+            transit: '二楼风雨连廊直通「旭桥单轨站」与「那霸巴士总站」！Day 4 利木津下车 1 分钟到前台，Day 8 到机场仅 11 分钟！',
+            highlights: ['推两只大行李箱完全不用过马路或淋雨', '房间 35㎡ 起跳超宽敞，高楼层看港景，洗漱备品高级', '步行 8 分钟到国际通起点、县厅前 Klook 集合点与琉贸百货'],
+            caution: '偏商务奢华风格，价格稍高，但无自驾交通丝滑度全冲绳第一。'
+          },
+          {
+            id: 'blossom-naha',
+            name: 'JR 九州那霸花博酒店（JR Kyushu Hotel Blossom Naha）',
+            area: '美荣桥站步行 5 分钟 / 国际通旁',
+            badge: '闺蜜逛吃最爽',
+            price: '¥950 – ¥1,500 / 晚',
+            transit: '美荣桥站 5 分钟，拐弯 1 分钟进国际通核心；门口就有 385 路去 PARCO，去泊港赏鲸极近',
+            highlights: ['闹中取静，买完药妆随时回房丢袋子再下楼继续逛', '干湿分离宽敞卫浴，两个女生早上化妆洗漱不打架！', '周边全是阿古猪涮涮锅和烧肉名店'],
+            caution: '双床房在 3 月旺季非常抢手，看到好价建议先锁。'
+          },
+          {
+            id: 'iconic-naha',
+            name: '那霸皇家花园酒店 Iconic（The Royal Park Hotel Iconic Naha）',
+            area: '县厅前站（Kencho-mae）旁',
+            badge: 'Klook 集合零步行',
+            price: '¥1,100 – ¥1,700 / 晚',
+            transit: '县厅前站直达，正对面就是琉贸百货与 Klook 南部一日游集合点，坐单轨 12 分钟到机场',
+            highlights: ['设施极新、现代琉球风质感绝佳', 'Day 6 早上 09:15 去县厅前集合下楼 2 分钟即达，多睡 15 分钟！', '坐单轨去首里穿琉球服、去歌町坐 PARCO 专线都超顺'],
+            caution: '订房务必选双床房（Twin），留意最新评价与房态。'
+          },
+          {
+            id: 'gracery-naha',
+            name: '那霸格拉斯丽酒店（Hotel Gracery Naha）',
+            area: '国际通正中心（近县厅前站 5 分钟）',
+            badge: '购物零距离',
+            price: '¥750 – ¥1,150 / 晚',
+            transit: '县厅前站步行 5 分钟，门前就是国际通、药妆店与 TK02 国际通入口站',
+            highlights: ['独立卫浴三分离（洗手台/马桶/淋浴分开），超适合两个女生！', '性价比高，一楼有免费行李秤方便春秋航空返程称重', '楼下 24 小时便利店和药妆买到深夜'],
+            caution: '标准双床房面积约 22㎡，战利品太多时摊箱略紧凑。'
+          }
+        ]
+      }
+    };
+
+    const CHIIKAWA_SPOTS = [
+      {
+        id: 'ck-restaurant',
+        name: 'Chiikawa Restaurant（ちいかわレストラン 冲绳 PARCO CITY 店）',
+        badge: '2026.02 全新开幕 · 必预约！',
+        location: 'SAN-A 浦添西海岸 PARCO CITY 1F（浦添市西洲 3-1-1）',
+        hours: '10:00 – 22:00（最后点单依官网）',
+        reservation: '⚠️ 优先预约制！海外游客可在 KKday 提前搜「Restaurant Chiikawa Okinawa PARCO CITY」购买预约席位+餐券。',
+        transit: '歌町站 330 国道侧站台乘 10:52 Karry Kanko 专线（¥300 仅收现金）直达；或 385 路；或打车 15 分钟。',
+        mustDo: [
+          '冲绳限定菜单（如「晒黑狮萨的塔可饭」、热带风情限定饮品甜点）',
+          '餐厅附设限定商品区，可入手厨师/服务员系列及冲绳餐厅限定杯盘徽章',
+          '超大主题墙与角色造景拍照打卡！'
+        ]
+      },
+      {
+        id: 'ck-shisa-parco',
+        name: 'シーサーのおみやげやさん（狮萨的伴手礼店 · PARCO CITY 本店）',
+        badge: '官方常设旗舰 · 商品最全',
+        location: 'SAN-A 浦添西海岸 PARCO CITY 3F',
+        hours: '10:00 – 22:00',
+        reservation: '平时免预约直接入场（如遇新品发售首日可能发整理券，建议上午 11:15 先逛 3F 再去 1F 吃饭）。',
+        transit: '与 Chiikawa 餐厅同栋！一站逛完免奔波！',
+        mustDo: [
+          '冲绳限定「狮萨（Shisa）风狮爷」造型吉伊、小八、乌萨奇毛绒挂件与玩偶',
+          '冲绳限定三味线（Sanshin）、红型花纹、Orion 啤酒联名、Suppaiman 梅干联名周边',
+          '门口巨型狮萨 & 吉伊立体雕塑必合影！满 ¥5,000 带护照可退税。'
+        ]
+      },
+      {
+        id: 'ck-airport',
+        name: 'シーサーのおみやげやさん（那霸机场国际线分店）',
+        badge: '2026.08 新开 · 离境捡漏！',
+        location: '那霸机场 国际航站楼 2F（安检前区域）',
+        hours: '配合机场营业（约 08:30 – 20:00，出行前再核对）',
+        reservation: '免预约，Day 1 落地踩点，Day 8 办完托运最后补货！',
+        transit: 'Day 8 坐单轨 12–14 分钟直达机场即达。',
+        mustDo: [
+          '补买 PARCO CITY 断货或临时想加购的狮萨挂件、贴纸、T恤与饼干礼盒',
+          '买完可随手提袋登机（注意春秋手提行李件数限制，尽量合并进 1 个随身大袋！）'
+        ]
+      },
+      {
+        id: 'ck-extra',
+        name: '国际通 & 扭蛋寻宝（补充彩蛋）',
+        badge: '顺路逛逛',
+        location: '国际通唐吉诃德 / 琉贸百货 / 各大扭蛋机区',
+        hours: '至深夜',
+        reservation: '免预约',
+        transit: '国际通步行即可。',
+        mustDo: [
+          '国际通没有官方 Chiikawa 旗舰店，但唐吉诃德与伴手礼店有冲绳「ご当地ちいかわ」地域限定挂件（苦瓜、凤梨、红薯塔造型）、袜子与最新扭蛋！'
+        ]
+      }
+    ];
+
+    const SHOPPING_HUBS = [
+      {
+        name: 'SAN-A 浦添西海岸 PARCO CITY',
+        tag: '综合首选 · Chiikawa 圣地',
+        bestFor: 'Chiikawa 餐厅+伴手礼店、Loft、3COINS、BEAMS、药妆、海景美食街',
+        transit: '歌町站 330 国道侧乘 Karry Kanko（10:52等，¥300只收现金）或 385 路或打车 15 分',
+        taxFree: '支持免税（满 ¥5,000）'
+      },
+      {
+        name: '国际通（Kokusai Dori）& 琉贸百货 Ryubo',
+        tag: '伴手礼 + 药妆夜购',
+        bestFor: '现烤红薯塔、雪盐金楚糕、黑糖、海葡萄、Orion T恤、大国药妆/松本清、唐吉诃德、护肤彩妆',
+        transit: '单轨「县厅前站」—「牧志站」直达',
+        taxFree: '多数店铺现场免税'
+      },
+      {
+        name: 'T Galleria Okinawa by DFS（新都心）',
+        tag: '大牌美妆免税',
+        bestFor: '国际一线美妆护肤、香水、包袋腕表（Karry Kanko 返程下车即达！）',
+        transit: '单轨「歌町站（Omoromachi）」2F 连廊直通',
+        taxFree: '免税购物（需携带护照与航班信息）'
+      },
+      {
+        name: 'Okinawa Outlet Mall Ashibinaa（奥特莱斯）',
+        tag: '折扣大牌 & 运动鞋服',
+        bestFor: 'Coach、Marc Jacobs、Nike、Adidas、Beams Outlet 等 100+ 品牌 3–8 折',
+        transit: '乘 Tokyo Bus TK02 直达（距濑长岛仅 10 分钟，Day 6 或 Day 7 均可顺路去！）',
+        taxFree: '大部分店铺支持免税'
+      }
+    ];
+
+    const FOODS = [
+      {
+        id: 'food-agu',
+        name: '阿古猪涮涮锅（Agu Pork Shabu-Shabu）',
+        area: '那霸',
+        category: '阿古猪',
+        spots: '那霸：まつもと（Matsumoto）/ 中山 Nakayama / 金武 Kinbutsu；北谷：Chatan Dining Chaa-Boo',
+        mustOrder: '阿古猪五花肉+梅花肉拼盘、海葡萄、最后收尾的杂炊粥',
+        reserve: '⚠️ 必须提前 2–4 周预约！',
+        needReserve: true,
+        transit: '那霸美荣桥/县厅前步行圈；北谷打车 5 分钟。',
+        note: '冲绳特有黑猪，油脂甘甜不腻，Day 5 赏鲸回来吃一顿最暖胃！'
+      },
+      {
+        id: 'food-shurisoba',
+        name: '首里荞麦面（Shuri Soba）',
+        area: '那霸',
+        category: '冲绳面',
+        spots: '那霸首里赤田町（单轨首里站步行 4 分钟）',
+        mustOrder: '首里そば（中碗）+ 冲绳炊饭（Jushii）',
+        reserve: '不接受预约 · 周四/周日公休（Day 5 周三上午 11:15 去最稳！）',
+        needReserve: false,
+        transit: 'Yui Rail 首里站步行 4 分钟',
+        note: '仅开 11:30–14:30 且经常提前售罄，纯手工劲道面条+透明清汤，仅收现金。'
+      },
+      {
+        id: 'food-eibun',
+        name: 'Okinawa Soba EIBUN（创意冲绳面）',
+        area: '那霸',
+        category: '冲绳面',
+        spots: '那霸壶屋通旁（单轨牧志站步行 8 分钟）',
+        mustOrder: 'BUNBUN 经典三味肉面、香菜/罗勒创意拌面',
+        reserve: '免预约（现场排队，翻台快）',
+        needReserve: false,
+        transit: '单轨牧志站步行 8 分钟（Day 4 逛完壶屋通吃刚好！）',
+        note: '前法餐主厨打造的冲绳面排队王，汤头浓郁清爽，女生接受度极高！'
+      },
+      {
+        id: 'food-yakiniku',
+        name: '琉球の牛 / 烧肉本部牧场（石垣牛 & 本部牛）',
+        area: '北谷',
+        category: '和牛烧肉',
+        spots: '北谷美国村（琉球の牛）/ 那霸国际通（本部牧场・琉球の牛）',
+        mustOrder: '特选冲绳和牛炙烤拼盘、厚切牛舌、海葡萄冷面',
+        reserve: '⚠️ 必须提前官网/TableCheck 预约！',
+        needReserve: true,
+        transit: '北谷美国村步行 / 那霸国际通步行',
+        note: '冲绳顶级黑毛和牛油花如大理石，晚餐高峰期 Walk-in 基本吃不上。'
+      },
+      {
+        id: 'food-kouri-shrimp',
+        name: 'KOURI SHRIMP 蒜蓉虾饭',
+        area: '北部&南部',
+        category: '小吃',
+        spots: '古宇利岛上岛后 3 分钟',
+        mustOrder: '经典原味蒜蓉牛油虾饭、香辣蒜蓉虾饭',
+        reserve: '免预约（公休日如排长队可外带去海滩吃）',
+        needReserve: false,
+        transit: 'Day 2 北部 Klook 团/包车必经',
+        note: '蒜香浓郁到灵魂出窍，二楼露台直接俯瞰古宇利跨海大桥，拍照巨出片！'
+      },
+      {
+        id: 'food-taco',
+        name: 'Taco Rice Cafe Kijimuna（欧姆蛋塔可饭）',
+        area: '北谷',
+        category: '小吃',
+        spots: '北谷美国村 Depot Island 2F（另有 PARCO CITY/国际通店）',
+        mustOrder: 'Omutaco 滑蛋芝士塔可饭 + 酪梨/照烧鸡肉加料',
+        reserve: '免预约',
+        needReserve: false,
+        transit: '美国村内步行即达（Day 1 晚餐首选！）',
+        note: '冲绳灵魂平民美食，嫩滑煎蛋铺在热米饭、辣肉酱和脆生菜上，超开胃。'
+      },
+      {
+        id: 'food-onigiri',
+        name: 'Pork Tamago Onigiri（猪肉蛋饭团）',
+        area: '那霸',
+        category: '小吃',
+        spots: '那霸机场国内线 1F / 国际通牧志市场本店 / 美国村店',
+        mustOrder: '炸岛豆腐味噌饭团、炸苦瓜天妇罗饭团、明太子蛋黄酱饭团',
+        reserve: '免预约',
+        needReserve: false,
+        transit: 'Day 1 落地缓冲 & Day 8 返程在机场顺手吃！',
+        note: '冲绳国民小吃，厚煎玉子烧+午餐肉+热米饭，趁热吃一口惊艳！'
+      },
+      {
+        id: 'food-hamabe',
+        name: '幸福松饼（濑长岛）/ 浜辺の茶屋（南城）',
+        area: '北部&南部',
+        category: '咖啡甜品',
+        spots: '濑长岛（幸せのパンケーキ）/ 南城市玉城（浜辺の茶屋）',
+        mustOrder: '原味舒芙蕾幸福松饼、海岛香草茶、黑糖肉桂吐司',
+        reserve: '幸福松饼⚠️提前 2 周官网约露台位；浜辺の茶屋现场候位',
+        needReserve: true,
+        transit: 'Day 6 濑长岛日落 + TK02 巴士返程',
+        note: '一边听浪看飞机贴海起降、一边吃云朵松饼，女生旅行最浪漫的下午茶！'
+      },
+      {
+        id: 'food-ohacorte',
+        name: 'oHacorte 水果塔 & Blue Seal 冰淇淋',
+        area: '那霸',
+        category: '咖啡甜品',
+        spots: '那霸机场 / 港川外人住宅街本店 / 美国村 & 国际通到处有 Blue Seal',
+        mustOrder: '草莓/柑橘限定水果塔、Blue Seal 盐味金楚糕雪糕 & 红薯冰淇淋',
+        reserve: '免预约（oHacorte 热门水果塔下午易售罄）',
+        needReserve: false,
+        transit: '那霸机场与市区随手买',
+        note: 'oHacorte 夹心饼干小铁盒也是颜值超高的伴手礼！'
+      }
+    ];
+
+    const BOOKING_CHECKLIST = [
+      {
+        id: 'chk-hotels',
+        phase: '现在（越早越好！）',
+        title: '预订前 3 晚北谷 + 后 4 晚那霸酒店（先锁免费取消双床房！）',
+        detail: '2027/03/20–22 为日本春分三连休+春假，Vessel Campana / LEQU / 丽嘉皇家 / JR Blossom 等热门双床房越早越便宜。',
+        priority: '最高优先'
+      },
+      {
+        id: 'chk-shurijo',
+        phase: '🔥 2027年1月1日 北京时间 12:00 准点开抢！',
+        title: '在 Webket 抢订 Day 4（3/23 14:00 或 14:30）全新首里城正殿入场票',
+        detail: '首里城新正殿已于 2026.11.23 开放！官方每月 1 号日本时间 13:00 提前两个月放票，3月全月票就是 2027/01/01 开抢（成人 ¥1,000）！',
+        priority: '定闹钟必抢'
+      },
+      {
+        id: 'chk-baggage',
+        phase: '出发前 1–2 个月',
+        title: '在春秋 App 加购返程 20–25kg 托运行李额（9C6245 / 9C6246）',
+        detail: '返程买 Chiikawa 玩偶、药妆与零食非常容易超重，提前在 App 买比机场现场便宜一半以上！',
+        priority: '必做'
+      },
+      {
+        id: 'chk-chiikawa',
+        phase: '出发前 1 个月（紧盯放票日！）',
+        title: '抢订 Day 7（3/26 12:30–13:30）PARCO CITY 1F「Chiikawa Restaurant」',
+        detail: '通过 KKday 搜索「Restaurant Chiikawa Okinawa PARCO CITY」买预约席位+餐券。',
+        priority: 'Chiikawa必抢'
+      },
+      {
+        id: 'chk-ryuso',
+        phase: '出发前 3–4 周',
+        title: '预约 Day 4（3/23 约 12:45–13:00）琉球服（琉装 Ryuso）换装体验',
+        detail: '推荐首里城旁「首里琉染（Shuri Ryusen，步行 7 分到守礼门）」或 Klook 国际通「Rental Ryuso Veni / 美ら美人」。',
+        priority: '高优先'
+      },
+      {
+        id: 'chk-klook-tours',
+        phase: '出发前 3–4 周',
+        title: '在 Klook 预订：Day 2 北部团(北谷上车/包车) + Day 3 青洞(北谷接送) + Day 5 下午赏鲸 + Day 6 南部团',
+        detail: 'Day 2 确认北谷可上车且不含水族馆票；Day 3 选乘船方案并备注近视面镜；Day 5 选 13:00 下午场免早起！',
+        priority: '高优先'
+      },
+      {
+        id: 'chk-limousine',
+        phase: '出发前 2–4 周',
+        title: '预订 Day 4 10:44 利木津巴士 Area A（LEQU 北谷 → 那霸巴士总站）',
+        detail: '通过 Japan Bus Online 或入住北谷酒店时请前台代订（Day 1 落地若坐 TK05 专线则免预约，直接 5 号站台排队）。',
+        priority: '推荐'
+      },
+      {
+        id: 'chk-restaurants',
+        phase: '出发前 2–4 周',
+        title: '预约热门晚餐：Day 2 琉球の牛（18:30）+ Day 5 那霸阿古猪涮涮锅（18:30）',
+        detail: '热门烧肉与阿古猪晚餐高峰无预约几乎吃不上，提前在官网/TableCheck/KKday 锁位。',
+        priority: '推荐'
+      },
+      {
+        id: 'chk-pancake',
+        phase: '出发前整 2 周',
+        title: '预约 Day 6（3/25 约 17:00）濑长岛「幸福松饼」海景露台位',
+        detail: '官网提前两周日本时间 00:00 开放预约（不强求露台位也可去岛上其他甜品咖啡厅）。',
+        priority: '可选加分'
+      }
+    ];
+
+    const PACKING_ITEMS = [
+      { id: 'pack-passport', name: '护照 + 日本签证 + Klook/Webket/酒店预约凭证截图', cat: '证件' },
+      { id: 'pack-cash', name: '日元现金 & ¥100 硬币（⚠️ Karry Kanko ¥300 专线、首里荞麦面、浜屋仅收现金！）', cat: '支付' },
+      { id: 'pack-cards', name: 'Apple Pay Suica + Visa/Mastercard 实体/拍卡信用卡（⚠️ TK02 巴士刷信用卡最稳）', cat: '支付' },
+      { id: 'pack-windbreaker', name: '轻薄防风外套 / 冲锋衣（3月下午出海赏鲸甲板风凉！）', cat: '衣物' },
+      { id: 'pack-ryuso-inner', name: '浅色低领轻薄打底衫（Day 4 穿琉球服打底不露领口、穿脱方便！）', cat: '琉球服' },
+      { id: 'pack-swim', name: '泳衣（Day 3 穿在衣服里面）+ 速干浴巾 + 干爽换洗衣物', cat: '浮潜' },
+      { id: 'pack-seasick', name: '日本晕船药（Day 5 下午赏鲸前 30–60 分钟必吃！）+ 日抛隐形眼镜', cat: '出海' },
+      { id: 'pack-sun', name: '高倍防晒霜 + 墨镜 + 好走的运动鞋（首里城/石叠道/玉泉洞）+ 折叠伞', cat: '防护' },
+      { id: 'pack-bag', name: '大号折叠购物袋 + 手卷真空压缩袋（装 Chiikawa 玩偶回程超省行李箱空间！）', cat: '购物' }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+
+    const defaultState = {
+      activeTab: 'itinerary',
+      activeDay: 1,
+      day2Variant: 'north-klook-bus',
+      day3Variant: 'snorkel',
+      day5Variant: 'whale-afternoon',
+      day6Variant: 'south-klook',
+      expandedStops: {},
+      savedItems: [],
+      checkedBookings: {},
+      checkedPacking: {},
+      pickedHotelP1: 'lequ-chatan',
+      pickedHotelP2: 'rihga-royal',
+      foodAreaFilter: '全部',
+      foodCatFilter: '全部',
+      budget: {
+        hotelPerNight: 1200,
+        toursPerPerson: 1600,
+        foodPerDay: 350,
+        transitPerPerson: 500,
+        shoppingPerPerson: 2500
+      }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(defaultState);
+        const parsed = JSON.parse(raw);
+        return {
+          ...structuredClone(defaultState),
+          ...parsed,
+          budget: { ...defaultState.budget, ...(parsed.budget || {}) }
+        };
+      } catch {
+        return structuredClone(defaultState);
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+      updateHeaderCounters();
+    }
+
+    function updateHeaderCounters() {
+      const doneCount = BOOKING_CHECKLIST.filter(item => state.checkedBookings[item.id]).length;
+      const elProg = document.getElementById('headerBookingProgress');
+      const elSaved = document.getElementById('headerSavedCount');
+      if (elProg) elProg.textContent = `${doneCount}/${BOOKING_CHECKLIST.length}`;
+      if (elSaved) elSaved.textContent = `${state.savedItems.length}`;
+    }
+
+    function toggleSave(id) {
+      if (state.savedItems.includes(id)) {
+        state.savedItems = state.savedItems.filter(x => x !== id);
+      } else {
+        state.savedItems.push(id);
+      }
+      saveState();
+      renderMain();
+    }
+
+    function isSaved(id) { return state.savedItems.includes(id); }
+
+    const ICONS = {
+      calendar: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>`,
+      hotel: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 13v.01"/><path d="M9 17v.01"/></svg>`,
+      bag: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`,
+      food: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>`,
+      compass: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
+      check: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`,
+      clock: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+      bus: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v6"/><path d="M16 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></svg>`,
+      alert: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`,
+      heart: (filled) => `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="${filled ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
+      chevron: (open) => `<svg class="w-4 h-4 transition-transform ${open ? 'rotate-180' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+    };
+
+    const TAB_ICONS = {
+      itinerary: ICONS.calendar,
+      hotels: ICONS.hotel,
+      chiikawa: ICONS.bag,
+      food: ICONS.food,
+      guide: ICONS.compass,
+      checklist: ICONS.check
+    };
+
+    function renderTabs() {
+      const container = document.getElementById('mainTabs');
+      container.innerHTML = TABS.map(t => {
+        const active = state.activeTab === t.id;
+        return `
+          <button
+            data-tab="${t.id}"
+            class="tab-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer ${
+              active
+                ? 'bg-[var(--primary)] text-[var(--primary-foreground)] shadow-sm'
+                : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)]'
+            }"
+          >
+            ${TAB_ICONS[t.id]}
+            <span>${t.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('button[data-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.tab;
+          saveState();
+          renderTabs();
+          renderMain();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    function renderOkinawaMap(activeDay) {
+      const pinsSvg = MAP_PINS.map(p => {
+        const isCurrent = p.day === activeDay;
+        const fill = isCurrent ? 'var(--primary)' : 'var(--chart-1)';
+        const radius = isCurrent ? 7.5 : 5;
+        const labelWeight = isCurrent ? '700' : '500';
+        const labelX = p.x > 165 ? p.x + 11 : (p.id === 'kerama' ? p.x : p.x - 10);
+        const anchor = p.x > 165 ? 'start' : (p.id === 'kerama' ? 'middle' : 'end');
+        const labelY = p.id === 'kerama' ? p.y - 12 : p.y + 4;
+        return `
+          <g class="map-pin" data-map-day="${p.day}">
+            ${isCurrent ? `<circle cx="${p.x}" cy="${p.y}" r="13" fill="var(--primary)" opacity="0.22"/>` : ''}
+            <circle cx="${p.x}" cy="${p.y}" r="${radius}" fill="${fill}" stroke="var(--card)" stroke-width="2"/>
+            <text x="${labelX}" y="${labelY}" text-anchor="${anchor}" font-size="10.5" font-weight="${labelWeight}" fill="${isCurrent ? 'var(--foreground)' : 'var(--muted-foreground)'}">
+              D${p.day} ${p.name}
+            </text>
+          </g>
+        `;
+      }).join('');
+
+      return `
+        <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
+            <div>
+              <h3 class="text-sm font-semibold text-[var(--foreground)]">冲绳动线示意地图</h3>
+              <p class="text-xs text-[var(--muted-foreground)]">点击任意地标直接跳转当天行程</p>
+            </div>
+            <span class="text-xs px-2 py-0.5 rounded-full soft-teal font-medium">先北后南不绕路</span>
+          </div>
+          <div class="my-2 flex items-center justify-center">
+            <svg viewBox="0 0 320 430" class="w-full max-w-[300px] h-auto select-none" aria-label="冲绳行程动线地图">
+              <path d="M238,24 C252,32 256,58 242,84 C232,102 222,120 205,138 C186,158 176,178 168,205 C160,235 162,258 176,278 C190,298 186,314 198,342 C210,368 206,396 184,412 C164,424 142,418 128,400 C116,382 114,358 120,330 C124,306 130,280 132,252 C134,225 136,198 148,172 C158,150 132,140 124,124 C118,108 134,94 158,100 C172,104 184,96 196,74 C208,52 224,18 238,24 Z"
+                fill="color-mix(in srgb, var(--chart-1) 14%, var(--background))"
+                stroke="color-mix(in srgb, var(--chart-1) 45%, var(--border))"
+                stroke-width="1.5" />
+              <ellipse cx="200" cy="82" rx="10" ry="7" fill="color-mix(in srgb, var(--chart-1) 24%, var(--background))" stroke="color-mix(in srgb, var(--chart-1) 50%, var(--border))" stroke-width="1.2"/>
+              <g>
+                <ellipse cx="48" cy="318" rx="9" ry="6" fill="color-mix(in srgb, var(--chart-1) 24%, var(--background))" stroke="color-mix(in srgb, var(--chart-1) 50%, var(--border))" stroke-width="1.2"/>
+                <ellipse cx="64" cy="334" rx="11" ry="7" fill="color-mix(in srgb, var(--chart-1) 24%, var(--background))" stroke="color-mix(in srgb, var(--chart-1) 50%, var(--border))" stroke-width="1.2"/>
+              </g>
+              <path d="M126,334 Q92,318 62,326" fill="none" stroke="var(--muted-foreground)" stroke-width="1.3" stroke-dasharray="3 3" opacity="0.7"/>
+              <path d="M112,368 L145,262 L148,215 L162,175 L145,112 L200,82" fill="none" stroke="var(--primary)" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.55"/>
+              <path d="M145,262 L136,300 L130,334 L178,336 L196,382 L112,368" fill="none" stroke="var(--chart-2)" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.55"/>
+              ${pinsSvg}
+            </svg>
+          </div>
+          <div class="pt-3 border-t border-[var(--card-border)] space-y-1.5 text-xs text-[var(--muted-foreground)]">
+            <div class="flex items-center justify-between">
+              <span>10:00 悠闲出门</span>
+              <span class="font-medium text-[var(--success)]">Day 1 / 3 / 4 / 5 / 7 / 8</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>仅此早起跟团（可切方案）</span>
+              <span class="font-medium text-[var(--warning)]">Day 2（9:15）/ Day 6（9:15）</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function getVariantKey(dayNum) {
+      if (dayNum === 2) return 'day2Variant';
+      if (dayNum === 3) return 'day3Variant';
+      if (dayNum === 5) return 'day5Variant';
+      if (dayNum === 6) return 'day6Variant';
+      return null;
+    }
+
+    function getActiveStops(dayObj) {
+      if (!dayObj.hasToggle) return dayObj.stops;
+      const key = getVariantKey(dayObj.day);
+      const selectedId = key ? state[key] : null;
+      const variant = dayObj.variants.find(v => v.id === selectedId) || dayObj.variants[0];
+      return variant.stops;
+    }
+
+    function formatMultiline(str) {
+      return str.replace(/\n/g, '<br/>');
+    }
+
+    function renderItineraryTab() {
+      const dayObj = DAYS.find(d => d.day === state.activeDay) || DAYS[0];
+      const stops = getActiveStops(dayObj);
+
+      const dayPills = DAYS.map(d => {
+        const active = d.day === state.activeDay;
+        const dotColor = d.paceType === 'strict' ? 'bg-[var(--warning)]' : 'bg-[var(--success)]';
+        return `
+          <button
+            data-day="${d.day}"
+            class="tab-btn shrink-0 text-left px-3.5 py-2.5 rounded-xl border cursor-pointer min-w-[126px] ${
+              active
+                ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)] shadow-sm'
+                : 'bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:border-[var(--primary)]'
+            }"
+          >
+            <div class="flex items-center justify-between gap-2 text-xs ${active ? 'opacity-90' : 'text-[var(--muted-foreground)]'}">
+              <span class="font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full ${active ? 'bg-[var(--primary-foreground)]' : dotColor}"></span>
+                Day ${d.day}
+              </span>
+              <span>${d.date} ${d.weekday}</span>
+            </div>
+            <div class="mt-1 text-xs font-medium truncate">${d.region}</div>
+          </button>
+        `;
+      }).join('');
+
+      let toggleHtml = '';
+      if (dayObj.hasToggle) {
+        const key = getVariantKey(dayObj.day);
+        const activeVar = state[key];
+        toggleHtml = `
+          <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3 flex flex-col gap-2.5">
+            <div class="text-xs font-medium text-[var(--muted-foreground)]">${dayObj.toggleLabel}（可按预算/起床时间自由切换）</div>
+            <div class="flex flex-wrap gap-2">
+              ${dayObj.variants.map(v => `
+                <button
+                  data-variant-day="${dayObj.day}"
+                  data-variant-id="${v.id}"
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium border cursor-pointer transition-colors ${
+                    activeVar === v.id
+                      ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+                      : 'bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:border-[var(--primary)]'
+                  }"
+                >
+                  ${v.name}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      const stopsHtml = stops.map((stop, idx) => {
+        const expanded = state.expandedStops[stop.id] !== false;
+        const saved = isSaved(stop.id);
+        return `
+          <article class="relative pl-6 sm:pl-8 pb-5 last:pb-0">
+            ${idx < stops.length - 1 ? `<div class="timeline-line absolute left-[7px] sm:left-[11px] top-6 bottom-0 w-0.5"></div>` : ''}
+            <div class="absolute left-0 sm:left-1 top-1.5 w-4 h-4 rounded-full border-2 border-[var(--card)] ${stop.needBook ? 'bg-[var(--warning)]' : 'bg-[var(--primary)]'}"></div>
+
+            <div class="card-hover rounded-2xl bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+              <div class="p-4 sm:p-5">
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div class="space-y-1.5">
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                      <span class="inline-flex items-center gap-1 font-mono font-semibold text-[var(--foreground)]">
+                        ${ICONS.clock} ${stop.time}
+                      </span>
+                      <span class="px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${stop.tag}</span>
+                      <span class="px-2 py-0.5 rounded-md font-medium ${stop.needBook ? 'soft-amber' : 'soft-green'}">${stop.bookBadge}</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-semibold text-[var(--foreground)]">${stop.name}</h3>
+                  </div>
+
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button data-save-id="${stop.id}" title="${saved ? '取消收藏' : '加入心愿收藏'}" class="p-2 rounded-lg border border-[var(--card-border)] cursor-pointer transition-colors ${saved ? 'text-[var(--chart-2)] bg-[var(--background)]' : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)]'}">
+                      ${ICONS.heart(saved)}
+                    </button>
+                    <button data-toggle-stop="${stop.id}" aria-expanded="${expanded}" class="p-2 rounded-lg border border-[var(--card-border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">
+                      ${ICONS.chevron(expanded)}
+                    </button>
+                  </div>
+                </div>
+
+                <p class="mt-2 text-sm text-[var(--muted-foreground)] leading-relaxed">${stop.intro}</p>
+
+                ${expanded ? `
+                  <div class="expand-panel mt-4 pt-4 border-t border-[var(--card-border)] grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                    <div class="md:col-span-2 rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+                      <div class="font-semibold text-[var(--foreground)] flex items-center gap-1.5">${ICONS.bus} 精准班车 / 在哪里等车 / 时刻与支付</div>
+                      <p class="text-[var(--muted-foreground)] leading-relaxed">${formatMultiline(stop.transit)}</p>
+                    </div>
+                    <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3 space-y-1">
+                      <div class="font-semibold text-[var(--foreground)]">✨ 怎么玩</div>
+                      <p class="text-[var(--muted-foreground)] leading-relaxed">${formatMultiline(stop.howToPlay)}</p>
+                    </div>
+                    <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3 space-y-2">
+                      <div class="space-y-1">
+                        <div class="font-semibold text-[var(--foreground)]">🎫 预约要求</div>
+                        <p class="text-[var(--muted-foreground)] leading-relaxed">${stop.reservation}</p>
+                      </div>
+                      <div class="pt-2 border-t border-[var(--card-border)] space-y-1">
+                        <div class="font-semibold text-[var(--foreground)] flex items-center gap-1.5">${ICONS.alert} 注意事项 & Buffer</div>
+                        <p class="text-[var(--muted-foreground)] leading-relaxed">${stop.tips}</p>
+                      </div>
+                    </div>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      return `
+        <section aria-label="日期选择" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          ${dayPills}
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <span class="px-2.5 py-1 rounded-full font-semibold soft-primary">Day ${dayObj.day} · ${dayObj.date} ${dayObj.weekday}</span>
+                  <span class="px-2.5 py-1 rounded-full font-medium ${dayObj.paceType === 'strict' ? 'soft-amber' : 'soft-green'}">${dayObj.paceBadge}</span>
+                  <span class="px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)]">${dayObj.holidayNote}</span>
+                </div>
+                <span class="text-xs text-[var(--muted-foreground)]">住宿：<strong class="text-[var(--foreground)]">${dayObj.stay}</strong></span>
+              </div>
+              <div>
+                <h2 class="text-lg sm:text-xl font-bold text-[var(--foreground)]">${dayObj.title}</h2>
+                <p class="mt-1 text-sm text-[var(--muted-foreground)] leading-relaxed">${dayObj.summary}</p>
+              </div>
+              ${toggleHtml}
+            </div>
+
+            <div class="pt-1">${stopsHtml}</div>
+
+            <div class="flex items-center justify-between pt-2">
+              <button id="prevDayBtn" ${dayObj.day === 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs sm:text-sm font-medium cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed hover:border-[var(--primary)]">
+                ← 上一天
+              </button>
+              <span class="text-xs text-[var(--muted-foreground)]">第 ${dayObj.day} / 8 天</span>
+              <button id="nextDayBtn" ${dayObj.day === 8 ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs sm:text-sm font-medium cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed hover:border-[var(--primary)]">
+                下一天 →
+              </button>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-20">
+            ${renderOkinawaMap(dayObj.day)}
+
+            <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-3">
+              <h3 class="text-sm font-semibold text-[var(--foreground)]">已选心仪酒店（含精准巴士对接）</h3>
+              <div class="space-y-2 text-xs">
+                <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--card-border)]">
+                  <div class="text-[var(--muted-foreground)]">3/20–3/23（3晚 · 北谷美国村）</div>
+                  <div class="mt-0.5 font-semibold text-[var(--foreground)]">${getHotelName(HOTELS.phase1.options, state.pickedHotelP1)}</div>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--card-border)]">
+                  <div class="text-[var(--muted-foreground)]">3/23–3/27（4晚 · 那霸单轨枢纽）</div>
+                  <div class="mt-0.5 font-semibold text-[var(--foreground)]">${getHotelName(HOTELS.phase2.options, state.pickedHotelP2)}</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button data-goto-tab="hotels" class="py-2 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] text-xs font-medium cursor-pointer hover:opacity-90">
+                  换心仪酒店
+                </button>
+                <button data-goto-tab="guide" class="py-2 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] text-xs font-medium cursor-pointer hover:opacity-90">
+                  全班车速查表
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      `;
+    }
+
+    function getHotelName(list, id) {
+      const found = list.find(h => h.id === id);
+      return found ? found.name : list[0].name;
+    }
+
+    function renderHotelPhase(phaseKey, phaseData, pickedId) {
+      return `
+        <section class="space-y-3">
+          <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-lg font-bold text-[var(--foreground)]">${phaseData.title}</h2>
+              <span class="text-xs px-2.5 py-1 rounded-full soft-teal font-medium">${phaseData.recommendedArea}</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)]">${phaseData.subtitle}</p>
+            <div class="pt-2 text-xs sm:text-sm text-[var(--foreground)] bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3 leading-relaxed">
+              <strong>为什么选这个位置？</strong> ${phaseData.areaWhy}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${phaseData.options.map(h => {
+              const picked = pickedId === h.id;
+              return `
+                <div class="card-hover rounded-2xl bg-[var(--card)] border ${picked ? 'border-[var(--primary)] ring-1 ring-[var(--primary)]' : 'border-[var(--border)]'} p-4 sm:p-5 flex flex-col justify-between gap-4">
+                  <div class="space-y-3">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-2 mb-1">
+                        <span class="text-xs px-2 py-0.5 rounded-md font-medium ${picked ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'soft-coral'}">${h.badge}</span>
+                        <span class="text-xs text-[var(--muted-foreground)]">${h.area}</span>
+                      </div>
+                      <h3 class="text-base font-bold text-[var(--foreground)]">${h.name}</h3>
+                    </div>
+
+                    <div class="text-xs space-y-1.5 bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-[var(--muted-foreground)]">参考房价</span>
+                        <span class="font-semibold text-[var(--foreground)]">${h.price}</span>
+                      </div>
+                      <div class="text-[var(--muted-foreground)] leading-relaxed pt-1 border-t border-[var(--card-border)]">
+                        <strong class="text-[var(--foreground)]">精准巴士/车站：</strong>${h.transit}
+                      </div>
+                    </div>
+
+                    <ul class="space-y-1.5 text-xs sm:text-sm text-[var(--muted-foreground)]">
+                      ${h.highlights.map(item => `<li class="flex items-start gap-2"><span class="text-[var(--success)] font-bold">✓</span><span>${item}</span></li>`).join('')}
+                    </ul>
+
+                    <p class="text-xs text-[var(--muted-foreground)] bg-[var(--background)] px-3 py-2 rounded-lg border border-[var(--card-border)]">
+                      ⚠️ ${h.caution}
+                    </p>
+                  </div>
+
+                  <button data-pick-hotel="${phaseKey}:${h.id}" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-semibold cursor-pointer transition-colors ${picked ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90'}">
+                    ${picked ? '✓ 已设为本段心仪酒店' : '选为本段心仪酒店'}
+                  </button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderHotelsTab() {
+      return `
+        <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5">
+          <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">无自驾晚起党最优住宿组合：北谷 3 晚 + 那霸单轨枢纽 4 晚</h2>
+          <p class="mt-1 text-sm text-[var(--muted-foreground)] leading-relaxed">
+            前 3 晚住北谷让你在 Day 2（北部团）和 Day 3（青洞浮潜）都能多睡 45 分钟；后 4 晚住旭桥/县厅前/美荣桥，Day 4 利木津 10:44 直达酒店旁，Day 6 南部团下楼 2 分钟集合，Day 7 买完战利品直接提回房！
+          </p>
+        </div>
+        ${renderHotelPhase('p1', HOTELS.phase1, state.pickedHotelP1)}
+        ${renderHotelPhase('p2', HOTELS.phase2, state.pickedHotelP2)}
+      `;
+    }
+
+    function renderChiikawaTab() {
+      const ckCards = CHIIKAWA_SPOTS.map(spot => {
+        const saved = isSaved(spot.id);
+        return `
+          <div class="card-hover rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block text-xs px-2.5 py-0.5 rounded-full font-medium soft-pink mb-1.5">${spot.badge}</span>
+                <h3 class="text-base sm:text-lg font-bold text-[var(--foreground)]">${spot.name}</h3>
+              </div>
+              <button data-save-id="${spot.id}" class="p-2 rounded-lg border border-[var(--card-border)] cursor-pointer ${saved ? 'text-[var(--chart-2)]' : 'text-[var(--muted-foreground)]'}">
+                ${ICONS.heart(saved)}
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3">
+              <div><strong class="text-[var(--foreground)]">地址：</strong><span class="text-[var(--muted-foreground)]">${spot.location}</span></div>
+              <div><strong class="text-[var(--foreground)]">营业时间：</strong><span class="text-[var(--muted-foreground)]">${spot.hours}</span></div>
+              <div class="sm:col-span-2"><strong class="text-[var(--foreground)]">精准交通：</strong><span class="text-[var(--muted-foreground)]">${spot.transit}</span></div>
+              <div class="sm:col-span-2"><strong class="text-[var(--foreground)]">预约要求：</strong><span class="text-[var(--muted-foreground)]">${spot.reservation}</span></div>
+            </div>
+            <ul class="space-y-1.5 text-xs sm:text-sm text-[var(--muted-foreground)]">
+              ${spot.mustDo.map(m => `<li class="flex items-start gap-2"><span class="text-[var(--chart-5)]">★</span><span>${m}</span></li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }).join('');
+
+      const mallCards = SHOPPING_HUBS.map(m => `
+        <div class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm sm:text-base font-bold text-[var(--foreground)]">${m.name}</h3>
+            <span class="text-xs px-2 py-0.5 rounded-md soft-teal font-medium">${m.tag}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed"><strong class="text-[var(--foreground)]">好买什么：</strong>${m.bestFor}</p>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)]">
+            <span>🚌 ${m.transit}</span>
+            <span class="font-medium text-[var(--success)]">${m.taxFree}</span>
+          </div>
+        </div>
+      `).join('');
+
+      return `
+        <section class="chiikawa-banner rounded-2xl border border-[var(--border)] p-5 sm:p-6 space-y-3">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-full font-semibold soft-pink">Chiikawa 冲绳全地图</span>
+            <span class="px-2.5 py-1 rounded-full font-medium soft-amber">全部排在最后两天买完直接装箱！</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold text-[var(--foreground)]">冲绳狮萨主场：PARCO 双圣地 + 那霸机场国际线 2F 分店</h2>
+          <p class="text-sm text-[var(--muted-foreground)] leading-relaxed max-w-3xl">
+            Day 7 早上 10:00 轻松出门坐 10:52 的 Karry Kanko 专线直冲 PARCO CITY（1F Chiikawa Restaurant + 3F 狮萨伴手礼旗舰店），Day 8 离境前还能在那霸机场国际线 2F 分店最后捡漏！
+          </p>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">${ckCards}</section>
+
+        <section class="space-y-3 pt-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-lg font-bold text-[var(--foreground)]">最后两天（那霸周边）购物扫货总览</h2>
+            <span class="text-xs text-[var(--muted-foreground)]">满 ¥5,000（不含税）带护照退税</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${mallCards}</div>
+          <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 text-xs sm:text-sm text-[var(--muted-foreground)] space-y-1">
+            <div class="font-semibold text-[var(--foreground)]">✈️ 春秋航空返程购物打包提醒（9C6246）</div>
+            <p>① 免税密封袋消耗品离境前勿拆封，超过 100ml 液体放托运箱；② 带 2–3 个<strong>手卷真空压缩袋</strong>装 Chiikawa 毛绒玩偶超省空间；③ 提前在春秋 App 买够托运行李额。</p>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderFoodTab() {
+      const areas = ['全部', '那霸', '北谷', '北部&南部'];
+      const cats = ['全部', '阿古猪', '冲绳面', '和牛烧肉', '小吃', '咖啡甜品'];
+
+      const filtered = FOODS.filter(f => {
+        const matchArea = state.foodAreaFilter === '全部' || f.area === state.foodAreaFilter;
+        const matchCat = state.foodCatFilter === '全部' || f.category === state.foodCatFilter;
+        return matchArea && matchCat;
+      });
+
+      return `
+        <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-4">
+          <div>
+            <h2 class="text-lg font-bold text-[var(--foreground)]">冲绳必吃美食地图（无车直达版）</h2>
+            <p class="mt-1 text-sm text-[var(--muted-foreground)]">按区域与品类筛选，点击 ❤️ 收藏你们最想吃的餐厅。</p>
+          </div>
+          <div class="space-y-2.5 text-xs">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)] mr-1 font-medium">区域：</span>
+              ${areas.map(a => `<button data-food-area="${a}" class="px-3 py-1.5 rounded-lg border cursor-pointer font-medium ${state.foodAreaFilter === a ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]' : 'bg-[var(--background)] text-[var(--foreground)] border-[var(--card-border)]'}">${a}</button>`).join('')}
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)] mr-1 font-medium">品类：</span>
+              ${cats.map(c => `<button data-food-cat="${c}" class="px-3 py-1.5 rounded-lg border cursor-pointer font-medium ${state.foodCatFilter === c ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]' : 'bg-[var(--background)] text-[var(--foreground)] border-[var(--card-border)]'}">${c}</button>`).join('')}
+            </div>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${filtered.map(f => {
+            const saved = isSaved(f.id);
+            return `
+              <article class="card-hover rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 flex flex-col justify-between gap-3">
+                <div class="space-y-2.5">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-1.5 text-xs mb-1">
+                        <span class="px-2 py-0.5 rounded-md soft-teal font-medium">${f.area}</span>
+                        <span class="px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)]">${f.category}</span>
+                        <span class="px-2 py-0.5 rounded-md font-medium ${f.needReserve ? 'soft-amber' : 'soft-green'}">${f.needReserve ? '需预约' : '免预约'}</span>
+                      </div>
+                      <h3 class="text-base font-bold text-[var(--foreground)]">${f.name}</h3>
+                    </div>
+                    <button data-save-id="${f.id}" class="p-2 rounded-lg border border-[var(--card-border)] cursor-pointer ${saved ? 'text-[var(--chart-2)]' : 'text-[var(--muted-foreground)]'}">
+                      ${ICONS.heart(saved)}
+                    </button>
+                  </div>
+                  <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">${f.note}</p>
+                  <div class="space-y-1.5 text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3">
+                    <div><strong class="text-[var(--foreground)]">推荐门店：</strong><span class="text-[var(--muted-foreground)]">${f.spots}</span></div>
+                    <div><strong class="text-[var(--foreground)]">必点招牌：</strong><span class="text-[var(--muted-foreground)]">${f.mustOrder}</span></div>
+                    <div><strong class="text-[var(--foreground)]">预约贴士：</strong><span class="text-[var(--muted-foreground)]">${f.reserve}</span></div>
+                    <div><strong class="text-[var(--foreground)]">交通方式：</strong><span class="text-[var(--muted-foreground)]">${f.transit}</span></div>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </section>
+      `;
+    }
+
+    function renderGuideTab() {
+      return `
+        <!-- Master Bus Timetable Cheat Sheet -->
+        <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-lg sm:text-xl font-bold text-[var(--foreground)]">🚌 8 天精准班车 & 候车站台速查表</h2>
+              <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">标清「在哪里等什么车次」「班次频率」「支付避坑」；2027年出发前一周建议在 Google Maps / NAVITIME 复核当季分钟微调。</p>
+            </div>
+            <span class="text-xs px-3 py-1 rounded-full soft-primary font-semibold">全行程无车攻略</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
+            ${BUS_CHEATSHEET.map(item => `
+              <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-1.5">
+                  <span class="font-bold text-sm text-[var(--foreground)]">${item.day} · ${item.route}</span>
+                  <span class="px-2 py-0.5 rounded font-medium ${item.strictness.includes('⚠️') ? 'soft-amber' : 'soft-green'}">${item.strictness}</span>
+                </div>
+                <div class="space-y-1 text-[var(--muted-foreground)] leading-relaxed">
+                  <div><strong class="text-[var(--foreground)]">车次：</strong>${item.busName}</div>
+                  <div><strong class="text-[var(--foreground)]">在哪里等：</strong>${item.boarding}</div>
+                  <div><strong class="text-[var(--foreground)]">参考时刻：</strong>${item.schedule}</div>
+                  <div><strong class="text-[var(--foreground)]">下车站：</strong>${item.alight}</div>
+                  <div><strong class="text-[var(--foreground)]">票价/支付：</strong>${item.pay}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+
+        <!-- Ryuso Guide -->
+        <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-lg font-bold text-[var(--foreground)]">👘 琉球服（琉装 Ryuso）体验完全攻略</h2>
+            <span class="text-xs px-2.5 py-1 rounded-full soft-coral font-medium">已排在 Day 4 · 首里城日</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+            <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+              <div class="font-bold text-[var(--foreground)]">① 首选最省脚力：首里琉染（Shuri Ryusen）</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">就在首里城公园步行 7–10 分钟处（全年无休 9:00–18:00），1973 年创立的正统红型染坊，换完正宗红型琉装直接步行去守礼门、全新开放的首里城正殿和金城町石叠道拍照，还能顺便体验 50 分钟珊瑚拓染！</p>
+            </div>
+            <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+              <div class="font-bold text-[var(--foreground)]">② 备选款式多：牧志/国际通琉装店（Veni / 美ら美人）</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">10:00–19:00（需 18:30 前归还），可在 Klook/ActivityJapan 直接订中文套餐（含编发与传统发饰草履），换好后从牧志站坐 10 分钟单轨或打车 12 分钟去首里城拍照，逛完回国际通还衣！</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Snorkeling & March Weather Q&A -->
+        <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-lg font-bold text-[var(--foreground)]">🤿 3月下旬浮潜 & 赏鲸须知</h2>
+              <p class="mt-1 text-sm text-[var(--muted-foreground)]">结论：<strong class="text-[var(--success)]">3月完全能浮潜且超推荐！</strong>跟正规团免费提供 5mm 防寒潜水衣下水不冷，且正值座头鲸赏鲸季！</p>
+            </div>
+            <span class="text-xs px-3 py-1 rounded-full soft-teal font-semibold">水温 21–22°C · 气温 17–22°C</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+            <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+              <div class="font-semibold text-[var(--foreground)]">穿 5mm 防寒衣下水：舒适 ✓</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">青之洞窟接送团免费配 5mm 全身防寒衣+救生衣，入水 1 分钟就暖和；唯一偏凉是上船吹风的 10 分钟，披防风衣即可。</p>
+            </div>
+            <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+              <div class="font-semibold text-[var(--foreground)]">下午赏鲸 vs 上午赏鲸</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">13:00 下午场发现座头鲸概率与上午一致（90%+）且不用早起；唯一下午风浪略大，提前 30–60 分钟必吃晕船药！</p>
+            </div>
+            <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-3.5 space-y-1.5">
+              <div class="font-semibold text-[var(--foreground)]">天气与樱花提醒</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">冲绳樱花 1–2 月已落，3 月满眼翠绿超适合看海；如遇 3 月大风停航，直接把 Day 5 出海和 Day 7 PARCO 室内购物对调！</p>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderChecklistTab() {
+      const doneBookings = BOOKING_CHECKLIST.filter(b => state.checkedBookings[b.id]).length;
+      const donePacking = PACKING_ITEMS.filter(p => state.checkedPacking[p.id]).length;
+
+      const b = state.budget;
+      const hotelPerPerson = Math.round((b.hotelPerNight * 7) / 2);
+      const foodPerPerson = Math.round(b.foodPerDay * 8);
+      const totalCnyPerPerson = hotelPerPerson + b.toursPerPerson + foodPerPerson + b.transitPerPerson + b.shoppingPerPerson;
+      const approxJpy = Math.round(totalCnyPerPerson * 21);
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-7 space-y-5">
+            <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
+                <div>
+                  <h2 class="text-lg font-bold text-[var(--foreground)]">行前预约时间轴清单（含 Webket 抢票闹钟）</h2>
+                  <p class="text-xs text-[var(--muted-foreground)]">勾选状态自动保存在本地浏览器</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-semibold soft-primary tabular-nums">${doneBookings} / ${BOOKING_CHECKLIST.length} 已完成</span>
+              </div>
+
+              <div class="space-y-2.5">
+                ${BOOKING_CHECKLIST.map(item => {
+                  const checked = !!state.checkedBookings[item.id];
+                  return `
+                    <label class="flex items-start gap-3 p-3 rounded-xl border border-[var(--card-border)] bg-[var(--background)] cursor-pointer hover:border-[var(--primary)] transition-colors">
+                      <input type="checkbox" data-booking-id="${item.id}" ${checked ? 'checked' : ''} class="mt-1 w-4 h-4 accent-[var(--primary)] cursor-pointer shrink-0" />
+                      <div class="space-y-1 flex-1">
+                        <div class="flex flex-wrap items-center gap-2 text-xs">
+                          <span class="font-semibold text-[var(--primary)]">${item.phase}</span>
+                          <span class="px-2 py-0.5 rounded soft-amber font-medium">${item.priority}</span>
+                        </div>
+                        <div class="text-sm font-semibold ${checked ? 'line-through text-[var(--muted-foreground)]' : 'text-[var(--foreground)]'}">${item.title}</div>
+                        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${item.detail}</p>
+                      </div>
+                    </label>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+
+            <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
+                <div>
+                  <h2 class="text-lg font-bold text-[var(--foreground)]">3月冲绳专属行李清单</h2>
+                  <p class="text-xs text-[var(--muted-foreground)]">涵盖现金硬币、琉球服打底、浮潜防风与春秋买买买</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-semibold soft-green tabular-nums">${donePacking} / ${PACKING_ITEMS.length}</span>
+              </div>
+              <div class="space-y-2">
+                ${PACKING_ITEMS.map(item => {
+                  const checked = !!state.checkedPacking[item.id];
+                  return `
+                    <label class="flex items-center gap-3 p-2.5 rounded-xl border border-[var(--card-border)] bg-[var(--background)] cursor-pointer hover:border-[var(--primary)]">
+                      <input type="checkbox" data-packing-id="${item.id}" ${checked ? 'checked' : ''} class="w-4 h-4 accent-[var(--primary)] cursor-pointer shrink-0" />
+                      <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] shrink-0">${item.cat}</span>
+                      <span class="text-xs sm:text-sm ${checked ? 'line-through text-[var(--muted-foreground)]' : 'text-[var(--foreground)]'}">${item.name}</span>
+                    </label>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          </div>
+
+          <aside class="lg:col-span-5 space-y-5 lg:sticky lg:top-20">
+            <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+              <div class="pb-3 border-b border-[var(--card-border)]">
+                <h2 class="text-lg font-bold text-[var(--foreground)]">人均预算估算器（不含已订机票）</h2>
+                <p class="text-xs text-[var(--muted-foreground)]">拖动滑块实时测算 8 天 7 夜人均花费</p>
+              </div>
+              <div class="rounded-xl bg-[var(--background)] border border-[var(--card-border)] p-4 flex items-end justify-between gap-3">
+                <div>
+                  <div class="text-xs text-[var(--muted-foreground)]">预计人均总花费（不含机票）</div>
+                  <div id="budgetTotalCny" class="text-2xl font-bold text-[var(--primary)] tabular-nums mt-0.5">¥${totalCnyPerPerson.toLocaleString()} <span class="text-xs font-normal text-[var(--muted-foreground)]">RMB</span></div>
+                </div>
+                <div id="budgetTotalJpy" class="text-xs font-mono text-[var(--muted-foreground)] tabular-nums">≈ JP¥${approxJpy.toLocaleString()}</div>
+              </div>
+              <div class="space-y-3.5 text-xs">
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-[var(--muted-foreground)]">酒店均价 / 每晚整间（7晚两人平摊）</span>
+                    <span id="lbl-hotelPerNight" class="font-semibold tabular-nums text-[var(--foreground)]">¥${b.hotelPerNight}/晚 → 人均 ¥${hotelPerPerson}</span>
+                  </div>
+                  <input type="range" data-budget-key="hotelPerNight" min="600" max="2600" step="100" value="${b.hotelPerNight}" class="w-full accent-[var(--primary)] cursor-pointer" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-[var(--muted-foreground)]">Klook一日游 / 浮潜赏鲸 / 琉球服 / 门票（人均）</span>
+                    <span id="lbl-toursPerPerson" class="font-semibold tabular-nums text-[var(--foreground)]">¥${b.toursPerPerson}</span>
+                  </div>
+                  <input type="range" data-budget-key="toursPerPerson" min="600" max="3800" step="100" value="${b.toursPerPerson}" class="w-full accent-[var(--primary)] cursor-pointer" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-[var(--muted-foreground)]">每日餐饮预算（8天人均）</span>
+                    <span id="lbl-foodPerDay" class="font-semibold tabular-nums text-[var(--foreground)]">¥${b.foodPerDay}/天 → ¥${foodPerPerson}</span>
+                  </div>
+                  <input type="range" data-budget-key="foodPerDay" min="200" max="800" step="50" value="${b.foodPerDay}" class="w-full accent-[var(--primary)] cursor-pointer" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-[var(--muted-foreground)]">当地交通（专线巴士/单轨/短途打车人均）</span>
+                    <span id="lbl-transitPerPerson" class="font-semibold tabular-nums text-[var(--foreground)]">¥${b.transitPerPerson}</span>
+                  </div>
+                  <input type="range" data-budget-key="transitPerPerson" min="250" max="1500" step="50" value="${b.transitPerPerson}" class="w-full accent-[var(--primary)] cursor-pointer" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1">
+                    <span class="text-[var(--muted-foreground)]">Chiikawa & 药妆伴手礼购物预算（人均）</span>
+                    <span id="lbl-shoppingPerPerson" class="font-semibold tabular-nums text-[var(--foreground)]">¥${b.shoppingPerPerson}</span>
+                  </div>
+                  <input type="range" data-budget-key="shoppingPerPerson" min="500" max="10000" step="250" value="${b.shoppingPerPerson}" class="w-full accent-[var(--primary)] cursor-pointer" />
+                </div>
+              </div>
+            </section>
+
+            <!-- Saved Wishlist Panel -->
+            <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="text-base font-bold text-[var(--foreground)]">我的心愿收藏夹（❤️ ${state.savedItems.length}）</h3>
+                ${state.savedItems.length > 0 ? `<button id="clearSavedBtn" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--error)] cursor-pointer">清空</button>` : ''}
+              </div>
+              ${renderSavedList()}
+            </section>
+          </aside>
+        </div>
+      `;
+    }
+
+    function findItemTitleById(id) {
+      for (const d of DAYS) {
+        const list = d.hasToggle ? d.variants.flatMap(v => v.stops) : d.stops;
+        const found = list.find(s => s.id === id);
+        if (found) return `Day ${d.day} · ${found.name}`;
+      }
+      const ck = CHIIKAWA_SPOTS.find(c => c.id === id);
+      if (ck) return `Chiikawa · ${ck.name}`;
+      const fd = FOODS.find(f => f.id === id);
+      if (fd) return `美食 · ${fd.name}`;
+      return id;
+    }
+
+    function renderSavedList() {
+      if (state.savedItems.length === 0) {
+        return `<p class="text-xs text-[var(--muted-foreground)]">在「每日行程」「Chiikawa」「美食地图」中点击 ❤️ 按钮，就会汇总到这里方便和朋友核对！</p>`;
+      }
+      return `
+        <ul class="space-y-2">
+          ${state.savedItems.map(id => `
+            <li class="flex items-center justify-between gap-2 text-xs p-2.5 rounded-xl bg-[var(--background)] border border-[var(--card-border)]">
+              <span class="text-[var(--foreground)] font-medium">${findItemTitleById(id)}</span>
+              <button data-save-id="${id}" class="text-[var(--muted-foreground)] hover:text-[var(--error)] cursor-pointer shrink-0">移除</button>
+            </li>
+          `).join('')}
+        </ul>
+      `;
+    }
+
+    function renderMain() {
+      const el = document.getElementById('mainContent');
+      switch (state.activeTab) {
+        case 'itinerary': el.innerHTML = renderItineraryTab(); break;
+        case 'hotels': el.innerHTML = renderHotelsTab(); break;
+        case 'chiikawa': el.innerHTML = renderChiikawaTab(); break;
+        case 'food': el.innerHTML = renderFoodTab(); break;
+        case 'guide': el.innerHTML = renderGuideTab(); break;
+        case 'checklist': el.innerHTML = renderChecklistTab(); break;
+      }
+      bindDynamicEvents();
+      updateHeaderCounters();
+    }
+
+    function bindDynamicEvents() {
+      const root = document.getElementById('mainContent');
+
+      root.querySelectorAll('[data-day]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeDay = Number(btn.dataset.day);
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-map-day]').forEach(pin => {
+        pin.addEventListener('click', () => {
+          state.activeDay = Number(pin.dataset.mapDay);
+          saveState();
+          renderMain();
+        });
+      });
+
+      const prevBtn = document.getElementById('prevDayBtn');
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          if (state.activeDay > 1) {
+            state.activeDay -= 1;
+            saveState();
+            renderMain();
+            window.scrollTo({ top: 120, behavior: 'smooth' });
+          }
+        });
+      }
+      const nextBtn = document.getElementById('nextDayBtn');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          if (state.activeDay < 8) {
+            state.activeDay += 1;
+            saveState();
+            renderMain();
+            window.scrollTo({ top: 120, behavior: 'smooth' });
+          }
+        });
+      }
+
+      root.querySelectorAll('[data-variant-day]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const dayNum = Number(btn.dataset.variantDay);
+          const key = getVariantKey(dayNum);
+          if (key) state[key] = btn.dataset.variantId;
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-toggle-stop]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.toggleStop;
+          state.expandedStops[id] = !(state.expandedStops[id] !== false);
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-save-id]').forEach(btn => {
+        btn.addEventListener('click', () => toggleSave(btn.dataset.saveId));
+      });
+
+      root.querySelectorAll('[data-goto-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.gotoTab;
+          saveState();
+          renderTabs();
+          renderMain();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      root.querySelectorAll('[data-pick-hotel]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const [phase, id] = btn.dataset.pickHotel.split(':');
+          if (phase === 'p1') state.pickedHotelP1 = id;
+          if (phase === 'p2') state.pickedHotelP2 = id;
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-food-area]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.foodAreaFilter = btn.dataset.foodArea;
+          saveState();
+          renderMain();
+        });
+      });
+      root.querySelectorAll('[data-food-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.foodCatFilter = btn.dataset.foodCat;
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-booking-id]').forEach(chk => {
+        chk.addEventListener('change', () => {
+          state.checkedBookings[chk.dataset.bookingId] = chk.checked;
+          saveState();
+          renderMain();
+        });
+      });
+      root.querySelectorAll('[data-packing-id]').forEach(chk => {
+        chk.addEventListener('change', () => {
+          state.checkedPacking[chk.dataset.packingId] = chk.checked;
+          saveState();
+          renderMain();
+        });
+      });
+
+      root.querySelectorAll('[data-budget-key]').forEach(slider => {
+        slider.addEventListener('input', () => {
+          state.budget[slider.dataset.budgetKey] = Number(slider.value);
+          saveState();
+          const b = state.budget;
+          const hotelPerPerson = Math.round((b.hotelPerNight * 7) / 2);
+          const foodPerPerson = Math.round(b.foodPerDay * 8);
+          const totalCny = hotelPerPerson + b.toursPerPerson + foodPerPerson + b.transitPerPerson + b.shoppingPerPerson;
+          const approxJpy = Math.round(totalCny * 21);
+
+          const cnyEl = document.getElementById('budgetTotalCny');
+          const jpyEl = document.getElementById('budgetTotalJpy');
+          if (cnyEl) cnyEl.innerHTML = `¥${totalCny.toLocaleString()} <span class="text-xs font-normal text-[var(--muted-foreground)]">RMB</span>`;
+          if (jpyEl) jpyEl.textContent = `≈ JP¥${approxJpy.toLocaleString()}`;
+
+          const lHotel = document.getElementById('lbl-hotelPerNight');
+          const lTours = document.getElementById('lbl-toursPerPerson');
+          const lFood = document.getElementById('lbl-foodPerDay');
+          const lTransit = document.getElementById('lbl-transitPerPerson');
+          const lShop = document.getElementById('lbl-shoppingPerPerson');
+          if (lHotel) lHotel.textContent = `¥${b.hotelPerNight}/晚 → 人均 ¥${hotelPerPerson}`;
+          if (lTours) lTours.textContent = `¥${b.toursPerPerson}`;
+          if (lFood) lFood.textContent = `¥${b.foodPerDay}/天 → ¥${foodPerPerson}`;
+          if (lTransit) lTransit.textContent = `¥${b.transitPerPerson}`;
+          if (lShop) lShop.textContent = `¥${b.shoppingPerPerson}`;
+        });
+      });
+
+      // Clear wishlist
+      const clearBtn = document.getElementById('clearSavedBtn');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          state.savedItems = [];
+          saveState();
+          renderMain();
+        });
+      }
+    }
+
+    document.getElementById('jumpChecklistBtn').addEventListener('click', () => {
+      state.activeTab = 'checklist';
+      saveState();
+      renderTabs();
+      renderMain();
+    });
+    document.getElementById('jumpWishlistBtn').addEventListener('click', () => {
+      state.activeTab = 'checklist';
+      saveState();
+      renderTabs();
+      renderMain();
+    });
+
+    renderTabs();
+    renderMain();
+  </script>
+</body>
+</html>
